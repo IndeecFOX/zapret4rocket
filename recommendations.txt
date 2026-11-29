@@ -18,9 +18,9 @@
  - Irkutsk|UDP:1|TCP:1|GV:1|RKN:5
  - Ivanovo|UDP:0|TCP:1|GV:1|RKN:1
  - Kaluga|UDP:4|TCP:1|GV:1|RKN:2
- - Kazan|UDP:0, 2, 3|TCP:1|GV:0, 1|RKN:1
+ - Kazan|UDP:0, 3, 2|TCP:1|GV:0, 1|RKN:1
  - Kiknur|UDP:0|TCP:0|GV:11|RKN:12
- - Kirov|UDP:0|TCP:0|GV:0|RKN:5
+ - Kirov|UDP:0|TCP:0|GV:0|RKN:7
  - Kondratovo|UDP:5|TCP:11|GV:11|RKN:0
  - Krasnaya Polyana|UDP:0|TCP:0|GV:0|RKN:7
  - Krasnodar|UDP:0|TCP:0|GV:0|RKN:5
@@ -39,7 +39,7 @@
  - Novosibirsk|UDP:5, 4, 6|TCP:0|GV:2, 0, 4|RKN:0
  - Omsk|UDP:1, 0|TCP:11|GV:1, 0|RKN:5
  - Oryol|UDP:0|TCP:0|GV:0|RKN:0
- - Podolsk|UDP:1|TCP:1|GV:5, 11|RKN:0
+ - Podolsk|UDP:1|TCP:1|GV:11, 5|RKN:0
  - Pskov|UDP:0|TCP:1|GV:0|RKN:0
  - Rostov-na-Donu|UDP:0, 1|TCP:0|GV:1, 0|RKN:0
  - Rostov-on-Don|UDP:0|TCP:0|GV:0|RKN:5
@@ -68,9 +68,9 @@
  - Voronezh|UDP:0|TCP:0|GV:0|RKN:2
  - Yanino-2|UDP:0|TCP:1|GV:1|RKN:0
  - Yaushi|UDP:2|TCP:0|GV:6|RKN:2
- - Yekaterinburg|UDP:0, 1, 3|TCP:0|GV:0, 1, 11|RKN:0
+ - Yekaterinburg|UDP:0, 1, 3|TCP:0|GV:1, 0, 11|RKN:0
  - Yelabuga|UDP:1, 7|TCP:0|GV:1|RKN:0
- - Yoshkar-Ola|UDP:0|TCP:1|GV:0|RKN:5
+ - Yoshkar-Ola|UDP:0, 1|TCP:1|GV:0, 1|RKN:5
  - Yuzhnyy|UDP:1|TCP:1|GV:6|RKN:0
  - Zelenodolsk|UDP:1|TCP:3|GV:3|RKN:4
  - Zelenogorsk|UDP:0|TCP:0|GV:0|RKN:14
@@ -472,7 +472,7 @@ Irkutsk - INSYS network|UDP:2|TCP:1|RKN:2
 Irkutsk - JSC ER-Telecom Holding|UDP:0|TCP:1|RKN:5
 Irkutsk - JSC ER-Telecom Holding Irkutsk branch|UDP:1, 0, 3|TCP:0|RKN:0
 Irkutsk - JSC Rostelecom regional branch Siberia|UDP:0|TCP:0|RKN:5
-Irkutsk - Limited Liability Company TTK-Svyaz|UDP:1|TCP:4|RKN:0
+Irkutsk - Limited Liability Company TTK-Svyaz|UDP:1|TCP:11|RKN:0
 Irkutsk - MTS Irkutsk|UDP:2|TCP:8|RKN:17
 Irkutsk - MTS PJSC|UDP:6, 2, 0|TCP:5|RKN:0
 Irkutsk - OJSC Sibirtelecom|UDP:8|TCP:1|RKN:1
@@ -567,7 +567,7 @@ Kazan - Rostelecom|UDP:0, 1|TCP:0|RKN:5
 Kazan - Rostelecom networks|UDP:0, 2|TCP:0|RKN:0
 Kazan - SkyNetwork Ltd.|UDP:0, 6|TCP:1|RKN:1
 Kazan - Tattelecom|UDP:0, 4, 1|TCP:1|RKN:7
-Kazan - TATTELECOM|UDP:0, 1, 4|TCP:1|RKN:5
+Kazan - TATTELECOM|UDP:0, 1, 4|TCP:0|RKN:5
 Kazan - Teleset Company. City of Kazan.|UDP:0, 1, 5|TCP:0|RKN:0
 Kemerovo - Closed Joint Stock Company Kuzbassenergosviaz|UDP:0|TCP:0|RKN:17
 Kemerovo - GIR SER|UDP:4|TCP:0|RKN:4
@@ -1492,7 +1492,7 @@ Procloud LLC|UDP:2|TCP:2|RKN:2
 Progress - RUAMUR|UDP:0|TCP:1|RKN:5
 Prokopyevsk - Electron-Service Ltd.|UDP:0|TCP:0|RKN:0
 Prokopyevsk - Joint Stock Company TransTeleCom|UDP:1|TCP:1|RKN:0
-Prokopyevsk - SIBNETWORKS NKZ nats|UDP:3|TCP:5|RKN:5
+Prokopyevsk - SIBNETWORKS NKZ nats|UDP:0|TCP:5|RKN:5
 Providence - Brown University|UDP:0|TCP:0|RKN:0
 Pskov - Pskovline Ltd.|UDP:0, 1, 2|TCP:1|RKN:0
 Pskov - Teleseti Plus Ltd|UDP:1, 0, 8|TCP:1|RKN:1
@@ -1738,6 +1738,7 @@ Simferopol - PE Tsibrankov Konstantin Igorevich|UDP:0|TCP:0|RKN:8
 Sinev Maksim Viktorovich|UDP:0|TCP:0|RKN:0
 Singapore - ACO TECH SERVICES LTD|UDP:0|TCP:2|RKN:5
 Singapore - tang|UDP:0|TCP:1|RKN:5
+SkyNet|UDP:1|TCP:1|RKN:1
 Skynet|UDP:0|TCP:1|RKN:0
 SkyNet - Saint Petersburg|UDP:1|TCP:1|RKN:0
 skynet - spb|UDP:0|TCP:1|RKN:0
@@ -1863,7 +1864,7 @@ St Petersburg - SPb Yota PAT|UDP:1, 2|TCP:0|RKN:0
 St Petersburg - SPBNIT|UDP:2, 0, 1|TCP:1|RKN:5
 St Petersburg - SPRINTHOST.RU LLC|UDP:0, 1|TCP:1|RKN:0
 St Petersburg - Start LLC|UDP:0, 3, 2|TCP:0|RKN:0
-St Petersburg - Tele2 Russia Groups|UDP:0, 1|TCP:4|RKN:0
+St Petersburg - Tele2 Russia Groups|UDP:0, 6|TCP:4|RKN:0
 St Petersburg - Teleskan-Intercom Ltd|UDP:0|TCP:0|RKN:0
 St Petersburg - Teleskan-Intercom Ltd. network|UDP:1|TCP:1|RKN:5
 St Petersburg - TELVIO Ltd.|UDP:0, 2|TCP:13|RKN:1
@@ -1997,4 +1998,3 @@ Tomsk - OJSC Sibirtelecom|UDP:1|TCP:1|RKN:0
 Tomsk - OOO NETCOM|UDP:6|TCP:3|RKN:15
 Tomsk - Part of traffic manipulation|UDP:1, 0|TCP:0|RKN:0
 Tomsk - PJSC Rostelecom|UDP:0|TCP:0|RKN:0
-Tomsk - Rostelecom networks|UDP:2, 3, 1|TCP:0|RKN:0
