@@ -11,6 +11,7 @@
  - Cherepovets|UDP:1|TCP:1|GV:1|RKN:5
  - Chernushka|UDP:1|TCP:1|GV:0|RKN:11
  - Dolgoprudnyy|UDP:1, 0|TCP:1|GV:1, 0, 3|RKN:0
+ - Dronten|UDP:2|TCP:3|GV:0|RKN:0
  - Engels|UDP:1|TCP:4|GV:0|RKN:0
  - Frankfurt am Main|UDP:0, 7|TCP:1|GV:0, 1, 6|RKN:0
  - Fryazino|UDP:0|TCP:1|GV:5|RKN:0
@@ -38,6 +39,7 @@
  - Novokuznetsk|UDP:1|TCP:0|GV:3, 11|RKN:4
  - Novosibirsk|UDP:5, 4, 6|TCP:0|GV:2, 0, 4|RKN:0
  - Omsk|UDP:1, 0|TCP:11|GV:1, 0|RKN:5
+ - Orel-Izumrud|UDP:0|TCP:0|GV:0|RKN:0
  - Oryol|UDP:0|TCP:0|GV:0|RKN:0
  - Podolsk|UDP:1|TCP:1|GV:11, 5|RKN:0
  - Pskov|UDP:0|TCP:1|GV:0|RKN:0
@@ -46,7 +48,7 @@
  - Ryazan|UDP:0|TCP:0|GV:1|RKN:2
  - Saint Petersburg|UDP:1, 0|TCP:0|GV:0, 1, 16|RKN:0
  - Samara|UDP:0, 1|TCP:1|GV:3|RKN:0
- - Saransk|UDP:0, 4|TCP:0|GV:0, 1|RKN:0
+ - Saransk|UDP:0, 1, 4|TCP:0|GV:0, 1|RKN:0
  - Sevastopol|UDP:0|TCP:11|GV:0|RKN:7
  - Severodvinsk|UDP:0, 1|TCP:0|GV:0, 1|RKN:0
  - Slobodskoy|UDP:1|TCP:0|GV:0|RKN:0
@@ -56,7 +58,7 @@
  - St Petersburg|UDP:0, 1|TCP:0|GV:1, 0|RKN:7
  - Stavropol|UDP:0, 1, 4|TCP:0|GV:0, 1|RKN:1
  - Stockholm|UDP:0|TCP:0|GV:0|RKN:6
- - Tatarsk|UDP:4|TCP:0|GV:11|RKN:5
+ - Tatarsk|UDP:4|TCP:0|GV:11|RKN:0
  - Tula|UDP:0|TCP:2|GV:2|RKN:5
  - Tuymazy|UDP:1|TCP:6|GV:1|RKN:5
  - Tver|UDP:4|TCP:1|GV:0|RKN:4
@@ -441,8 +443,8 @@ Grozny - CJSC Vainah Telecom|UDP:3|TCP:3|GV:0|RKN:0
 Grozny - IT Outsourcing LLC|UDP:3|TCP:0|GV:0|RKN:0
 Gubkin - SigmaTV network|UDP:1|TCP:1|GV:1|RKN:5
 Gubkin - SVYAZ-TELECOM|UDP:1|TCP:1|GV:1|RKN:5
-Gukovo - JSC Rostelecom regional branch Siberia|UDP:5|TCP:1|GV:1|RKN:4
-Gus-Khrustalnyy - TeleServise Ltd|UDP:1, 0|TCP:0|GV:0, 1|RKN:0
+Gukovo - JSC Rostelecom regional branch Siberia|UDP:5|TCP:1|RKN:4
+Gus-Khrustalnyy - TeleServise Ltd|UDP:1, 0|TCP:0|RKN:0
 h1Not Foundh1The requested URL linefieldsispcity was not fou|UDP:1|TCP:3|RKN:13
 Haverfordwest - Global Connectivity Solutions LLP|UDP:0|TCP:0|RKN:5
 Helsinki - Aeza International LTD|UDP:1|TCP:0|RKN:0
@@ -1337,7 +1339,7 @@ Obruchevo - Moscow Local Telephone Network OAO MGTS|UDP:0|TCP:0|RKN:0
 Obsharovka - METROMAX-VINF|UDP:0|TCP:0|RKN:5
 Odintsovo - AO Teleradiocompany Odintsovo|UDP:1|TCP:0|RKN:0
 Odintsovo - Iskratelecom CJSC|UDP:2, 1, 0|TCP:0|RKN:0
-Odintsovo - Iskratelecom JSC|UDP:0, 2, 3|TCP:2|RKN:4
+Odintsovo - Iskratelecom JSC|UDP:0, 1, 2|TCP:2|RKN:4
 Odintsovo - JSC Ufanet|UDP:0, 3, 1|TCP:0|RKN:0
 Odintsovo - Odincovo broadband nets|UDP:1|TCP:2|RKN:5
 Odintsovo - ODINTV|UDP:1, 0|TCP:1|RKN:0
@@ -1996,5 +1998,3 @@ Tomsk - National Research Tomsk Polytechnic University|UDP:6|TCP:2|RKN:4
 Tomsk - New Telesystems|UDP:1, 0|TCP:5|RKN:5
 Tomsk - OJSC Sibirtelecom|UDP:1|TCP:1|RKN:0
 Tomsk - OOO NETCOM|UDP:6|TCP:3|RKN:15
-Tomsk - Part of traffic manipulation|UDP:1, 0|TCP:0|RKN:0
-Tomsk - PJSC Rostelecom|UDP:0|TCP:0|RKN:0
