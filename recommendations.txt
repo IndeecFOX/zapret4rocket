@@ -11,7 +11,7 @@
  - Cherepovets|UDP:1|TCP:1|GV:1|RKN:5
  - Chernushka|UDP:1|TCP:1|GV:0|RKN:11
  - Dolgoprudnyy|UDP:1, 0|TCP:1|GV:1, 0, 3|RKN:0
- - Dronten|UDP:2|TCP:3|GV:0|RKN:0
+ - Dronten|UDP:2|TCP:3|GV:1|RKN:0
  - Engels|UDP:1|TCP:4|GV:0|RKN:0
  - Frankfurt am Main|UDP:0, 7|TCP:1|GV:0, 1, 6|RKN:0
  - Fryazino|UDP:0|TCP:1|GV:5|RKN:0
@@ -26,6 +26,7 @@
  - Krasnaya Polyana|UDP:0|TCP:0|GV:0|RKN:7
  - Krasnodar|UDP:0|TCP:0|GV:0|RKN:5
  - Krasnokamensk|UDP:2|TCP:0|GV:1|RKN:7
+ - Krasnoyarsk|UDP:6|TCP:0|GV:1|RKN:9
  - Kudrovo|UDP:0|TCP:0|GV:0|RKN:5
  - Kursk|UDP:1|TCP:1|GV:1|RKN:5
  - Labinsk|UDP:2|TCP:0|GV:0|RKN:0
@@ -37,16 +38,17 @@
  - Norilsk|UDP:8|TCP:15|GV:17|RKN:11
  - Novocheboksarsk|UDP:0|TCP:0|GV:0|RKN:5
  - Novokuznetsk|UDP:1|TCP:0|GV:3, 11|RKN:4
- - Novosibirsk|UDP:5, 4, 6|TCP:0|GV:2, 0, 4|RKN:0
+ - Novosibirsk|UDP:5, 4, 6|TCP:0|GV:2, 4, 16|RKN:0
  - Omsk|UDP:1, 0|TCP:11|GV:1, 0|RKN:5
  - Orel-Izumrud|UDP:0|TCP:0|GV:0|RKN:0
  - Oryol|UDP:0|TCP:0|GV:0|RKN:0
- - Podolsk|UDP:1|TCP:1|GV:11, 5|RKN:0
+ - Podolsk|UDP:1, 2|TCP:1|GV:11, 5|RKN:0
  - Pskov|UDP:0|TCP:1|GV:0|RKN:0
  - Rostov-na-Donu|UDP:0, 1|TCP:0|GV:1, 0|RKN:0
  - Rostov-on-Don|UDP:0|TCP:0|GV:0|RKN:5
  - Ryazan|UDP:0|TCP:0|GV:1|RKN:2
- - Saint Petersburg|UDP:1, 0|TCP:0|GV:0, 1, 16|RKN:0
+ - Saint Petersburg|UDP:1, 0, 7|TCP:0|GV:0, 1, 16|RKN:0
+ - Sakharovo|UDP:1|TCP:9|GV:1|RKN:1
  - Samara|UDP:0, 1|TCP:1|GV:3|RKN:0
  - Saransk|UDP:0, 1, 4|TCP:0|GV:0, 1|RKN:0
  - Sevastopol|UDP:0|TCP:11|GV:0|RKN:7
@@ -236,7 +238,7 @@ Belyashi - Andrey Chuenkov PE|UDP:1|TCP:0|GV:0|RKN:2
 Berdsk - Media Holding TVK Ltd.|UDP:2|TCP:2|GV:2|RKN:1
 Berdsk - Rostelecom networks|UDP:0|TCP:0|GV:5|RKN:5
 Berlin - DLine Media LLC|UDP:0, 1|TCP:0|GV:0, 6|RKN:0
-Berlin - Hostes|UDP:0, 1|TCP:0|GV:0, 3|RKN:0
+Berlin - Hostes|UDP:1|TCP:0|GV:0|RKN:0
 Berzovskiy - MiraLogic Telecommunication Systems|UDP:0|TCP:0|GV:0|RKN:5
 Beslan - Limited Liability Company Irtelcom|UDP:1, 0|TCP:1|GV:2, 0|RKN:0
 Beslan - SOES Vladikavkaz|UDP:0|TCP:0|GV:0|RKN:5
@@ -441,8 +443,8 @@ Goryachiy Klyuch - Digital-Dialogue|UDP:0|TCP:0|GV:0|RKN:0
 granline|UDP:0|TCP:2|GV:1|RKN:0
 Grozny - CJSC Vainah Telecom|UDP:3|TCP:3|GV:0|RKN:0
 Grozny - IT Outsourcing LLC|UDP:3|TCP:0|GV:0|RKN:0
-Gubkin - SigmaTV network|UDP:1|TCP:1|GV:1|RKN:5
-Gubkin - SVYAZ-TELECOM|UDP:1|TCP:1|GV:1|RKN:5
+Gubkin - SigmaTV network|UDP:1|TCP:1|RKN:5
+Gubkin - SVYAZ-TELECOM|UDP:1|TCP:1|RKN:5
 Gukovo - JSC Rostelecom regional branch Siberia|UDP:5|TCP:1|RKN:4
 Gus-Khrustalnyy - TeleServise Ltd|UDP:1, 0|TCP:0|RKN:0
 h1Not Foundh1The requested URL linefieldsispcity was not fou|UDP:1|TCP:3|RKN:13
@@ -528,7 +530,7 @@ JustLan - |UDP:1|TCP:0|RKN:0
 justlan - voronezh|UDP:1|TCP:5|RKN:12
 k-telekom|UDP:0|TCP:1|RKN:0
 Kaliningrad - CORBINA-BROADBAND|UDP:0|TCP:0|RKN:0
-Kaliningrad - OOO Kompaniya Etype|UDP:0, 1, 2|TCP:0|RKN:0
+Kaliningrad - OOO Kompaniya Etype|UDP:0, 1, 4|TCP:0|RKN:0
 Kaliningrad - PJSC Rostelecom North-West Region|UDP:1, 0|TCP:0|RKN:14
 Kaliningrad - PJSC Rostelecom North-West region|UDP:0|TCP:0|RKN:0
 Kaliningrad - PJSC Vimpelcom|UDP:1|TCP:5|RKN:5
@@ -1525,7 +1527,7 @@ Rome - Aeza Group LLC|UDP:1|TCP:4|RKN:0
 Rossoh - CORBINA-BROADBAND|UDP:3|TCP:0|RKN:0
 Rossosh - Rostelecom networks|UDP:1|TCP:2|RKN:4
 rostelecom|UDP:0, 1|TCP:0|RKN:0
-Rostelecom|UDP:1, 0|TCP:0|RKN:0
+Rostelecom|UDP:1, 0, 2|TCP:0|RKN:0
 Rostelecom - 0|UDP:0|TCP:0|RKN:11
 Rostelecom - Arkhangelsk|UDP:0|TCP:1|RKN:5
 Rostelecom - Astrakhan|UDP:0|TCP:0|RKN:0
@@ -1707,7 +1709,7 @@ Sharan - Bashinformsvyaz Company RUMS DSL|UDP:0|TCP:1|RKN:8
 Sharan - PJSC Bashinformsvyaz|UDP:0|TCP:8|RKN:4
 Sharanga - Rostelecom networks|UDP:1|TCP:1|RKN:5
 Sharya - Verhnevolzhsky Branch|UDP:0|TCP:11|RKN:0
-Shatura - UDP Ltd.|UDP:1|TCP:1|RKN:1
+Shatura - UDP Ltd.|UDP:1|TCP:1|RKN:5
 Shcherbinka - GORCOM|UDP:0|TCP:2|RKN:4
 Shchyokino - CORBINA-BROADBAND|UDP:1|TCP:0|RKN:0
 Shchyokino - IT Ltd.|UDP:0|TCP:5|RKN:5
@@ -1996,5 +1998,3 @@ Tomsk - JSC Rostelecom regional branch Siberia|UDP:0, 1|TCP:1|RKN:0
 Tomsk - Limited Company Information and Consulting Agency|UDP:2, 4|TCP:5|RKN:2
 Tomsk - National Research Tomsk Polytechnic University|UDP:6|TCP:2|RKN:4
 Tomsk - New Telesystems|UDP:1, 0|TCP:5|RKN:5
-Tomsk - OJSC Sibirtelecom|UDP:1|TCP:1|RKN:0
-Tomsk - OOO NETCOM|UDP:6|TCP:3|RKN:15
