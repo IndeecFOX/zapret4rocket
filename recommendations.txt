@@ -11,7 +11,7 @@
  - Cheboksary|UDP:0|TCP:1|GV:1|RKN:1
  - Cherepovets|UDP:1|TCP:1|GV:1|RKN:5
  - Chernushka|UDP:1|TCP:1|GV:0|RKN:11
- - Dolgoprudnyy|UDP:1, 0, 3|TCP:1|GV:0, 1, 3|RKN:0
+ - Dolgoprudnyy|UDP:1, 0, 3|TCP:0|GV:0, 1, 3|RKN:0
  - Domodedovo|UDP:1|TCP:0|GV:2|RKN:0
  - Dronten|UDP:2|TCP:3|GV:1|RKN:0
  - Engels|UDP:1|TCP:4|GV:0|RKN:0
@@ -21,6 +21,7 @@
  - Irkutsk|UDP:1|TCP:1|GV:1|RKN:5
  - Ivanovo|UDP:0|TCP:1|GV:1|RKN:1
  - Kaluga|UDP:4|TCP:1|GV:1|RKN:2
+ - Kantemirovka|UDP:8|TCP:0|GV:0|RKN:0
  - Kazan|UDP:0, 3, 2|TCP:1|GV:0, 1|RKN:1
  - Kiknur|UDP:0|TCP:0|GV:11|RKN:12
  - Kirov|UDP:0|TCP:0|GV:0, 4|RKN:2
@@ -46,14 +47,16 @@
  - Oryol|UDP:0|TCP:0|GV:0|RKN:0
  - Perm|UDP:0|TCP:1|GV:1|RKN:0
  - Podolsk|UDP:1, 2|TCP:1|GV:11, 5|RKN:0
+ - Polyarnyy|UDP:0|TCP:3|GV:0|RKN:1
  - Pskov|UDP:0|TCP:1|GV:0|RKN:0
- - Rostov-na-Donu|UDP:0, 1|TCP:0|GV:1, 0|RKN:0
+ - Rostov-na-Donu|UDP:0, 1|TCP:0|GV:0, 1|RKN:0
  - Rostov-on-Don|UDP:0|TCP:0|GV:0|RKN:5
  - Ryazan|UDP:0|TCP:0|GV:1|RKN:2
  - Saint Petersburg|UDP:1, 0, 4|TCP:0|GV:0, 1, 3|RKN:12
  - Sakharovo|UDP:1|TCP:9|GV:1|RKN:1
  - Samara|UDP:0, 1|TCP:1|GV:3|RKN:0
  - Saransk|UDP:0, 1, 4|TCP:0|GV:0, 1|RKN:0
+ - Saratov|UDP:7|TCP:4|GV:1|RKN:13
  - Sevastopol|UDP:0|TCP:11|GV:0|RKN:7
  - Severodvinsk|UDP:0, 1|TCP:0|GV:0, 1|RKN:0
  - Slobodskoy|UDP:1|TCP:0|GV:0|RKN:0
@@ -61,7 +64,7 @@
  - Sochi|UDP:3|TCP:3|GV:1|RKN:0
  - Sokolovyy|UDP:8|TCP:0|GV:0|RKN:0
  - St Petersburg|UDP:0, 1|TCP:0|GV:1, 0|RKN:7
- - Stavropol|UDP:0, 1, 4|TCP:0|GV:0, 1|RKN:1
+ - Stavropol|UDP:0, 1, 4|TCP:0|GV:0, 1, 3|RKN:1
  - Stockholm|UDP:0|TCP:0|GV:0|RKN:6
  - Taganrog|UDP:2|TCP:0|GV:0|RKN:0
  - Tatarsk|UDP:4|TCP:0|GV:11|RKN:0
@@ -70,7 +73,7 @@
  - Tula|UDP:0|TCP:2|GV:2|RKN:5
  - Tuymazy|UDP:1|TCP:6|GV:1|RKN:5
  - Tver|UDP:4|TCP:0|GV:0|RKN:0
- - Tyumen|UDP:1, 2, 5|TCP:17|GV:0, 1, 11|RKN:11
+ - Tyumen|UDP:2, 0, 1|TCP:17|GV:1, 0, 3|RKN:11
  - Ufa|UDP:1, 0|TCP:6|GV:0, 1|RKN:0
  - Uglich|UDP:2|TCP:1|GV:1|RKN:2
  - Vardane|UDP:0|TCP:1|GV:1|RKN:0
@@ -407,7 +410,7 @@ Elista - PJSC Rostelecom|UDP:0|TCP:5|GV:0|RKN:4
 Enem - Southen Telecommunication Maintainer|UDP:0, 1|TCP:3|GV:1, 5, 14|RKN:0
 Enerhodar - OOO Tenor|UDP:0, 1|TCP:0|GV:0, 6, 3|RKN:0
 Engels - JSC ER-Telecom Holding Lipetsk branch|UDP:8|TCP:11|GV:2|RKN:14
-Engels - PJSC Rostelecom|UDP:0, 1|TCP:0|GV:0, 1, 11|RKN:2
+Engels - PJSC Rostelecom|UDP:0, 1|TCP:0|GV:0, 1|RKN:2
 ER-Telecom Holding - Kirov|UDP:1|TCP:1|GV:0|RKN:5
 ER-Telecom Tomsk Branch - Tomsk|UDP:1|TCP:3|GV:3|RKN:8
 Etelecom|UDP:0|TCP:0|GV:0, 5|RKN:5
@@ -440,9 +443,9 @@ Gelendzhik - Rustel LLC|UDP:1|TCP:1|GV:0, 1|RKN:4
 Gelendzhik - Timer LLC|UDP:0|TCP:0|GV:1|RKN:0
 Georgiyevsk - SerDi TeleCom LTD|UDP:1, 8|TCP:0|GV:0, 3|RKN:0
 Gertsena - CJSC ER-Telecom Holding Kirov branch|UDP:2, 5|TCP:1|GV:0, 2|RKN:5
-Gertsena - JSC ER-Telecom Holding|UDP:0, 1|TCP:1|GV:0|RKN:0
-Gertsena - VOLOGDA|UDP:0|TCP:0|GV:0|RKN:0
-Glazov - Garant-G Ltd|UDP:0|TCP:0|GV:0|RKN:0
+Gertsena - JSC ER-Telecom Holding|UDP:0, 1|TCP:1|RKN:0
+Gertsena - VOLOGDA|UDP:0|TCP:0|RKN:0
+Glazov - Garant-G Ltd|UDP:0|TCP:0|RKN:0
 Glazov - Garant-G Ltd.|UDP:0|TCP:0|RKN:9
 Gorskaya - brand AtHome|UDP:3|TCP:1|RKN:4
 Goryachiy Klyuch - Digital-Dialogue|UDP:0|TCP:0|RKN:0
@@ -663,7 +666,7 @@ Kotelnich - JSC VolgaTelecom|UDP:0|TCP:1|RKN:0
 Kotelniki - AVK-Wellcom Ltd.|UDP:1, 8|TCP:5|RKN:5
 Kotlas - Astra-Sever LTD|UDP:1|TCP:3|RKN:17
 Kotovsk - OJSC Rostelecom|UDP:2|TCP:0|RKN:0
-Kovdor - Teleradiokompaniya Kandalaksha LLC|UDP:1, 0|TCP:0|RKN:5
+Kovdor - Teleradiokompaniya Kandalaksha LLC|UDP:1, 3|TCP:0|RKN:5
 Kovrov - Informatsionnye Tekhnologii LLC|UDP:0|TCP:0|RKN:0
 Kovrov - OOO Kiss|UDP:1|TCP:0|RKN:2
 Kozlovka - VolgaTelecom Cheboxary|UDP:1|TCP:1|RKN:5
@@ -891,7 +894,7 @@ Mikhaylovsk - OJSC Rostelecom Macroregional Branch South|UDP:0, 1|TCP:1|RKN:5
 Mikhaylovsk - PJSC Vimpelcom|UDP:0|TCP:0|RKN:12
 Mikhaylovsk - Sll Computer  Communication System|UDP:0, 2|TCP:1|RKN:5
 Mikheyevo - MKS Telecom LLC|UDP:1|TCP:1|RKN:5
-Mikhnevo - MKS Telecom LLC|UDP:1, 2, 5|TCP:1|RKN:5
+Mikhnevo - MKS Telecom LLC|UDP:1, 2, 0|TCP:1|RKN:5
 Mineralnye Vody - CORBINA-BROADBAND|UDP:5, 8|TCP:5|RKN:5
 Mineralnye Vody - Stavropol branch of OJSC Rostelecom|UDP:2|TCP:3|RKN:16
 Minusinsk - Alfatel Ltd|UDP:0|TCP:0|RKN:2
@@ -1438,7 +1441,7 @@ Perm - CJSC COMSTAR-Regiony|UDP:8, 0|TCP:1|RKN:12
 Perm - CORBINA-BROADBAND|UDP:1, 0, 2|TCP:0|RKN:0
 Perm - JSC ER-Telecom Holding|UDP:1|TCP:1|RKN:5
 Perm - Lukyanov Evgeniy Vladimirovich PE|UDP:1|TCP:0|RKN:0
-Perm - MTS PJSC|UDP:2, 0, 1|TCP:1|RKN:0
+Perm - MTS PJSC|UDP:2, 0, 1|TCP:0|RKN:0
 Perm - OJSC ER-Telecom Perm|UDP:0, 1, 2|TCP:0|RKN:5
 Perm - OJSC Rostelecom|UDP:1, 6, 3|TCP:0|RKN:0
 Perm - OJSC uralsvyazinform|UDP:1, 0, 6|TCP:0|RKN:13
@@ -1464,7 +1467,7 @@ Petro-Slavyanka - SPRINTHOST.RU LLC|UDP:1|TCP:2|RKN:2
 Petropavlovsk-Kamchatsky - OJSC Rostelecom|UDP:1|TCP:1|RKN:1
 Petropavlovsk-Kamchatsky - Rostelecom networks|UDP:1|TCP:11|RKN:1
 Petrozavodsk - CityLink Ltd|UDP:0, 6, 1|TCP:11|RKN:2
-Petrozavodsk - CityLink Ltd ISP|UDP:1, 4|TCP:1|RKN:1
+Petrozavodsk - CityLink Ltd ISP|UDP:1, 4|TCP:1|RKN:0
 Petrozavodsk - Rostelecom networks|UDP:0|TCP:0|RKN:0
 Petrozavodsk - Svyazservice LTD|UDP:0|TCP:0|RKN:9
 Pinerovka - Helou LLC|UDP:0|TCP:3|RKN:6
@@ -1662,7 +1665,7 @@ Samara - Telecommunication networks JSC|UDP:1, 0, 3|TCP:0|RKN:0
 Samaralan - Samara|UDP:2|TCP:0|RKN:5
 Sanarposi - Net By Net Holding LLC|UDP:8, 6|TCP:1|RKN:15
 Saransk - CityLink Ltd|UDP:0, 1|TCP:1|RKN:1
-Saransk - Contact TV Inc.|UDP:0, 5|TCP:0|RKN:0
+Saransk - Contact TV Inc.|UDP:0, 3|TCP:0|RKN:0
 Saransk - CONTACTTV|UDP:2|TCP:1|RKN:0
 Saransk - Dynamic IP Poools customers in the|UDP:0, 1|TCP:0|RKN:0
 Saransk - NAT Pool Mordovia|UDP:0, 1|TCP:0|RKN:0
@@ -1680,7 +1683,7 @@ Saratov - MTS PJSC|UDP:0, 4, 1|TCP:1|RKN:0
 Saratov - PJSC MegaFon|UDP:1|TCP:1|RKN:2
 Saratov - PJSC Rostelecom|UDP:0, 1|TCP:0|RKN:0
 Saratov - PJSC Vimpelcom|UDP:0, 1, 3|TCP:1|RKN:0
-Saratov - Rostelecom networks|UDP:0, 1, 7|TCP:0|RKN:4
+Saratov - Rostelecom networks|UDP:1, 0, 7|TCP:0|RKN:4
 Saratov - SM Ltd.|UDP:0, 1, 2|TCP:0|RKN:0
 Saratov - Tele2 Russia IP Network|UDP:1|TCP:3|RKN:5
 Saratov - VTT-4 Retail-2 Saratovskaya obl.|UDP:5|TCP:0|RKN:0
@@ -1754,6 +1757,7 @@ Skynet|UDP:0|TCP:1|RKN:0
 SkyNet - Saint Petersburg|UDP:1|TCP:1|RKN:0
 skynet - spb|UDP:0|TCP:1|RKN:0
 Skynet - Spb|UDP:2|TCP:0|RKN:8
+Skynet - St.Petersburg|UDP:0|TCP:3|RKN:12
 SkyNet Networks|UDP:1|TCP:12|RKN:1
 Slavyansk-na-Kubani - Adamyan Arayik Stepanovich|UDP:0|TCP:3|RKN:0
 Slavyansk-na-Kubani - TeleCentr Ltd.|UDP:2|TCP:0|RKN:15
@@ -1775,7 +1779,7 @@ Sochi - Dmitriy V. Kozmenko|UDP:1, 3|TCP:0|RKN:0
 Sochi - OJSC Rostelecom Macroregional Branch South|UDP:0|TCP:1|RKN:4
 Sochi - PAO Rostelecom|UDP:0|TCP:1|RKN:0
 Sochi - PE Andrey Slesarev|UDP:4|TCP:1|RKN:0
-Sochi - PJSC Vimpelcom|UDP:0, 1|TCP:0|RKN:0
+Sochi - PJSC Vimpelcom|UDP:0, 1, 2|TCP:0|RKN:0
 Sochi - Rostelecom South Region|UDP:0, 1|TCP:0|RKN:0
 Sofia - DA International Group Ltd.|UDP:3|TCP:2|RKN:9
 Solnechnogorsk - NCNET|UDP:1|TCP:0|RKN:2
@@ -1994,7 +1998,3 @@ Tolyatti - InfoLada Ltd|UDP:0, 1|TCP:11|RKN:5
 Tolyatti - Infoline networks|UDP:3, 1, 0|TCP:1|RKN:5
 Tolyatti - LADA-MEDIA Ltd.|UDP:1, 3|TCP:1|RKN:0
 Tolyatti - LLC Tvoi Telecom|UDP:0, 3, 1|TCP:1|RKN:5
-Tolyatti - Net of Optik Line Ltd|UDP:0, 1|TCP:0|RKN:5
-Tolyatti - PJSC Rostelecom|UDP:0|TCP:0|RKN:0
-Tolyatti - PJSC Vimpelcom|UDP:0|TCP:0|RKN:11
-Tolyatti - Rostelecom networks|UDP:5, 0, 2|TCP:0|RKN:0
