@@ -11,7 +11,7 @@
  - Cheboksary|UDP:0|TCP:1|GV:1|RKN:1
  - Cherepovets|UDP:1|TCP:1|GV:1|RKN:5
  - Chernushka|UDP:1|TCP:1|GV:0|RKN:11
- - Dolgoprudnyy|UDP:1, 0, 3|TCP:0|GV:0, 1, 3|RKN:0
+ - Dolgoprudnyy|UDP:1, 0, 2|TCP:0|GV:0, 1, 3|RKN:0
  - Domodedovo|UDP:1|TCP:0|GV:2|RKN:0
  - Dronten|UDP:2|TCP:3|GV:1|RKN:0
  - Engels|UDP:1|TCP:4|GV:0|RKN:0
@@ -19,6 +19,7 @@
  - Fryazino|UDP:0|TCP:1|GV:5|RKN:0
  - Iglino|UDP:1|TCP:3|GV:1|RKN:9
  - Irkutsk|UDP:1|TCP:1|GV:1|RKN:5
+ - Isheyevka|UDP:0|TCP:1|GV:1|RKN:12
  - Ivanovo|UDP:0|TCP:1|GV:1|RKN:1
  - Kaluga|UDP:4|TCP:1|GV:1|RKN:2
  - Kantemirovka|UDP:8|TCP:0|GV:0|RKN:0
@@ -73,7 +74,7 @@
  - Tomsk|UDP:0|TCP:6|GV:3|RKN:0
  - Tula|UDP:0|TCP:2|GV:2|RKN:5
  - Tuymazy|UDP:1|TCP:6|GV:1|RKN:5
- - Tver|UDP:4|TCP:0|GV:0|RKN:0
+ - Tver|UDP:4|TCP:0|GV:0, 1|RKN:0
  - Tyumen|UDP:2, 0, 1|TCP:17|GV:1, 0, 3|RKN:11
  - Ufa|UDP:1, 0|TCP:6|GV:0, 1|RKN:0
  - Uglich|UDP:2|TCP:1|GV:1|RKN:2
@@ -442,7 +443,7 @@ Gatchina - SPBNIT|UDP:1|TCP:1|GV:0|RKN:0
 Gelendzhik - OJSC Rostelecom Macroregional Branch South|UDP:0, 3|TCP:1|GV:1|RKN:0
 Gelendzhik - PAO Rostelecom|UDP:0, 1|TCP:1|GV:1|RKN:5
 Gelendzhik - Rustel LLC|UDP:1|TCP:1|GV:0, 1|RKN:4
-Gelendzhik - Timer LLC|UDP:0|TCP:0|GV:1|RKN:0
+Gelendzhik - Timer LLC|UDP:0|TCP:0|RKN:0
 Georgiyevsk - SerDi TeleCom LTD|UDP:1, 8|TCP:0|RKN:0
 Gertsena - CJSC ER-Telecom Holding Kirov branch|UDP:2, 5|TCP:1|RKN:5
 Gertsena - JSC ER-Telecom Holding|UDP:0, 1|TCP:1|RKN:0
@@ -1504,7 +1505,7 @@ Pontonnyy - Global Network Management Inc|UDP:0|TCP:0|RKN:6
 Poronaysk - FORTUNA Ltd|UDP:0|TCP:0|RKN:0
 Povedniki - Lofis LLC|UDP:0|TCP:2|RKN:5
 Pridonskoy - OJSC Telecom-Service|UDP:0|TCP:1|RKN:0
-Primorsko-Akhtarsk - KOMPAS|UDP:1|TCP:0|RKN:0
+Primorsko-Akhtarsk - KOMPAS|UDP:6|TCP:0|RKN:0
 Privolzhsk - Svyaz-Energo Ltd.|UDP:1|TCP:5|RKN:5
 Procloud LLC|UDP:2|TCP:2|RKN:2
 Progress - RUAMUR|UDP:0|TCP:1|RKN:5
@@ -1549,7 +1550,7 @@ Rostelecom - Balashiha|UDP:1|TCP:3|RKN:2
 Rostelecom - Chelyabinsk|UDP:2|TCP:3|RKN:0
 Rostelecom - Kazan|UDP:1|TCP:1|RKN:11
 rostelecom - kirov|UDP:0|TCP:0|RKN:5
-Rostelecom - Krasnodar|UDP:0|TCP:0|RKN:2
+Rostelecom - Krasnodar|UDP:0, 2|TCP:0|RKN:0
 Rostelecom - Lipetsk|UDP:2, 3|TCP:0|RKN:5
 rostelecom - moscow|UDP:1|TCP:0|RKN:0
 Rostelecom - Moscow|UDP:0, 8, 1|TCP:0|RKN:5
@@ -1619,6 +1620,7 @@ rt - Moscow|UDP:1|TCP:1|RKN:14
 rt - vologda|UDP:1|TCP:1|RKN:0
 RTK - Krasnodar|UDP:0|TCP:0|RKN:0
 Ruamur|UDP:0|TCP:1|RKN:5
+Rubinet - Yakutsk|UDP:3|TCP:0|RKN:13
 Rubtsovsk - JSC Rostelecom regional branch Siberia|UDP:0|TCP:0|RKN:0
 Rubtsovsk - OJSC Sibirtelecom|UDP:1, 0|TCP:0|RKN:1
 Rudnitskiy - OJSC Rostelecom|UDP:0|TCP:1|RKN:1
@@ -1996,5 +1998,3 @@ timer|UDP:4|TCP:0|RKN:0
 TIS-DIALOG|UDP:6|TCP:0|RKN:5
 Tolmachvo - Rostelecom networks|UDP:0|TCP:0|RKN:11
 Tolyatti - AIST Networks|UDP:8, 1, 3|TCP:3|RKN:1
-Tolyatti - Commerce Network|UDP:0, 1|TCP:0|RKN:5
-Tolyatti - CORBINA-BROADBAND|UDP:1, 2|TCP:0|RKN:0
