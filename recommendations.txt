@@ -47,7 +47,7 @@
  - Orel-Izumrud|UDP:0|TCP:0|GV:0|RKN:0
  - Oryol|UDP:0|TCP:0|GV:0|RKN:0
  - Perm|UDP:0|TCP:1|GV:1|RKN:0
- - Podolsk|UDP:1, 2|TCP:1|GV:11, 5|RKN:0
+ - Podolsk|UDP:1, 2, 8|TCP:1|GV:11, 0, 5|RKN:0
  - Polyarnyy|UDP:0|TCP:3|GV:0|RKN:1
  - Pskov|UDP:0|TCP:1|GV:0|RKN:0
  - Rostov-na-Donu|UDP:0, 1|TCP:0|GV:0, 1|RKN:0
@@ -666,7 +666,7 @@ Kostroma - SVEN|UDP:3|TCP:11|RKN:8
 Kostroma - Technical Unit of Telecommunication|UDP:0|TCP:11|RKN:4
 Kostromskoy District - SVEN|UDP:1|TCP:0|RKN:15
 Kotelnich - JSC VolgaTelecom|UDP:0|TCP:1|RKN:0
-Kotelniki - AVK-Wellcom Ltd.|UDP:1, 8|TCP:5|RKN:5
+Kotelniki - AVK-Wellcom Ltd.|UDP:8|TCP:5|RKN:5
 Kotlas - Astra-Sever LTD|UDP:1|TCP:3|RKN:17
 Kotovsk - OJSC Rostelecom|UDP:2|TCP:0|RKN:0
 Kovdor - Teleradiokompaniya Kandalaksha LLC|UDP:1, 3|TCP:0|RKN:5
@@ -1019,7 +1019,7 @@ Moscow - International Hosting Company Limited|UDP:8|TCP:6|RKN:11
 Moscow - Internet-Cosmos Ltd.|UDP:7, 3, 5|TCP:0|RKN:5
 Moscow - IpServer|UDP:0|TCP:0|RKN:4
 Moscow - Iskratelecom CJSC|UDP:2|TCP:1|RKN:0
-Moscow - Iskratelecom JSC|UDP:2, 0, 1|TCP:0|RKN:0
+Moscow - Iskratelecom JSC|UDP:2, 1, 0|TCP:0|RKN:0
 Moscow - ISP-company COMPLAT|UDP:0, 1, 4|TCP:0|RKN:0
 Moscow - IT Outsourcing LLC|UDP:0, 1, 2|TCP:0|RKN:0
 Moscow - it-garage|UDP:3|TCP:0|RKN:0
@@ -1885,7 +1885,7 @@ St Petersburg - SPb Yota PAT|UDP:1, 2|TCP:0|RKN:0
 St Petersburg - SPBNIT|UDP:2, 0, 1|TCP:1|RKN:5
 St Petersburg - SPRINTHOST.RU LLC|UDP:0, 1|TCP:1|RKN:0
 St Petersburg - Start LLC|UDP:0, 3, 2|TCP:0|RKN:0
-St Petersburg - Tele2 Russia Groups|UDP:0, 6|TCP:4|RKN:0
+St Petersburg - Tele2 Russia Groups|UDP:0, 1|TCP:4|RKN:0
 St Petersburg - Teleskan-Intercom Ltd|UDP:0|TCP:0|RKN:0
 St Petersburg - Teleskan-Intercom Ltd. network|UDP:1|TCP:1|RKN:5
 St Petersburg - TELVIO Ltd.|UDP:0, 2|TCP:13|RKN:1
