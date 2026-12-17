@@ -37,6 +37,7 @@
  - Labinsk|UDP:2|TCP:0|GV:0|RKN:0
  - Lobnya|UDP:3|TCP:0|GV:0|RKN:0
  - Mariinsk|UDP:3|TCP:0|GV:0|RKN:0
+ - Maykop|UDP:8|TCP:17|GV:0|RKN:17
  - Mineralnye Vody|UDP:5|TCP:5|GV:11|RKN:5
  - Moscow|UDP:0, 1, 4|TCP:0|GV:0, 1, 4|RKN:0
  - Murino|UDP:0|TCP:0|GV:0|RKN:1
@@ -86,7 +87,7 @@
  - Voronezh|UDP:0|TCP:0|GV:0, 1|RKN:0
  - Yanino-2|UDP:0|TCP:1|GV:1|RKN:0
  - Yaushi|UDP:2|TCP:0|GV:6|RKN:2
- - Yekaterinburg|UDP:0, 3, 1|TCP:1|GV:1, 0, 11|RKN:0
+ - Yekaterinburg|UDP:0, 3, 1|TCP:1|GV:0, 1, 11|RKN:0
  - Yelabuga|UDP:1, 7|TCP:0|GV:1|RKN:0
  - Yoshkar-Ola|UDP:0, 1|TCP:1|GV:0, 1, 3|RKN:5
  - Yuzhnyy|UDP:1|TCP:1|GV:6|RKN:0
@@ -442,7 +443,7 @@ Fryazevo - Tele2 Russia Groups|UDP:0|TCP:1|GV:1|RKN:2
 Fryazino - Fryazino.net|UDP:2, 3, 0|TCP:1|GV:1, 0, 3|RKN:4
 Furmanov - Rostelecom networks|UDP:0|TCP:1|GV:0|RKN:0
 Gatchina - IT Region Network|UDP:0, 1, 2|TCP:0|GV:0, 1, 6|RKN:5
-Gatchina - SPBNIT|UDP:1|TCP:1|GV:0|RKN:0
+Gatchina - SPBNIT|UDP:1|TCP:1|RKN:0
 Gelendzhik - OJSC Rostelecom Macroregional Branch South|UDP:0, 3|TCP:1|RKN:0
 Gelendzhik - PAO Rostelecom|UDP:0, 1|TCP:1|RKN:5
 Gelendzhik - Rustel LLC|UDP:1|TCP:1|RKN:4
@@ -1805,7 +1806,7 @@ Sredneuralsk - PJSC MegaFon|UDP:0, 2|TCP:0|RKN:0
 St Petersburg - Aeza Group LLC|UDP:2, 0|TCP:0|RKN:5
 St Petersburg - Alex Group LLC|UDP:1|TCP:0|RKN:0
 St Petersburg - AO ElectronTelecom|UDP:0, 5, 6|TCP:0|RKN:9
-St Petersburg - Arkhangelskaya oblast|UDP:0|TCP:10|RKN:0
+St Petersburg - Arkhangelskaya oblast|UDP:0|TCP:0|RKN:0
 St Petersburg - Asarta LLC|UDP:1, 0, 4|TCP:0|RKN:5
 St Petersburg - B2B B2C Network|UDP:0|TCP:0|RKN:4
 St Petersburg - Beget LLC|UDP:0, 1, 2|TCP:0|RKN:0
@@ -1997,4 +1998,3 @@ Terenga - Rostelecom networks|UDP:1|TCP:11|RKN:5
 Tikhoretsk - PJSC Rostelecom Macroregional Branch South|UDP:1|TCP:1|RKN:2
 Tikhvin - CityLink Ltd|UDP:7|TCP:2|RKN:1
 Tikhvin - SPBNIT|UDP:1|TCP:3|RKN:0
-Timashyovsk - PAO Rostelecom|UDP:0, 2|TCP:1|RKN:0
