@@ -24,7 +24,7 @@
  - Ivanovo|UDP:0|TCP:1|GV:1|RKN:1
  - Kaluga|UDP:4|TCP:1|GV:1|RKN:2
  - Kantemirovka|UDP:8|TCP:0|GV:0|RKN:0
- - Kazan|UDP:0, 3, 2|TCP:1|GV:0, 1|RKN:1
+ - Kazan|UDP:3, 0, 2|TCP:1|GV:0, 1|RKN:1
  - Kiknur|UDP:0|TCP:0|GV:11|RKN:12
  - Kirov|UDP:0, 1|TCP:0|GV:0, 1, 4|RKN:0
  - Kondratovo|UDP:5|TCP:11|GV:11|RKN:0
@@ -39,14 +39,14 @@
  - Mariinsk|UDP:3|TCP:0|GV:0|RKN:0
  - Maykop|UDP:8|TCP:17|GV:0|RKN:17
  - Mineralnye Vody|UDP:5|TCP:5|GV:11|RKN:5
- - Moscow|UDP:0, 1, 4|TCP:0|GV:0, 1, 4|RKN:0
+ - Moscow|UDP:0, 1, 4|TCP:1|GV:1, 0, 4|RKN:0
  - Murino|UDP:0|TCP:0|GV:0|RKN:1
  - Naberezhnyye Chelny|UDP:0|TCP:0|GV:1|RKN:0
  - Nizhniy Novgorod|UDP:0|TCP:1|GV:1|RKN:16
  - Norilsk|UDP:8|TCP:15|GV:17|RKN:11
  - Novocheboksarsk|UDP:0|TCP:0|GV:0|RKN:5
  - Novokuznetsk|UDP:1|TCP:0|GV:3, 11|RKN:4
- - Novosibirsk|UDP:5, 4, 6|TCP:0|GV:2, 4, 16|RKN:0
+ - Novosibirsk|UDP:5, 6, 4|TCP:0|GV:2, 1, 4|RKN:0
  - Omsk|UDP:1, 0|TCP:11|GV:1, 0|RKN:5
  - Orel-Izumrud|UDP:0|TCP:0|GV:0|RKN:0
  - Oryol|UDP:0|TCP:0|GV:0|RKN:0
@@ -83,6 +83,7 @@
  - Ufa|UDP:1, 0|TCP:6|GV:0, 1|RKN:0
  - Uglich|UDP:2|TCP:1|GV:1|RKN:2
  - Vardane|UDP:0|TCP:1|GV:1|RKN:0
+ - Velikiy Novgorod|UDP:0|TCP:0|GV:1|RKN:5
  - Volga|UDP:6|TCP:6|GV:6|RKN:0
  - Voronezh|UDP:0|TCP:0|GV:0, 1|RKN:0
  - Yanino-2|UDP:0|TCP:1|GV:1|RKN:0
@@ -442,7 +443,7 @@ Fremont - Kakharov Orinbassar|UDP:0|TCP:0|GV:6|RKN:10
 Fryazevo - Tele2 Russia Groups|UDP:0|TCP:1|GV:1|RKN:2
 Fryazino - Fryazino.net|UDP:2, 3, 0|TCP:1|GV:1, 0, 3|RKN:4
 Furmanov - Rostelecom networks|UDP:0|TCP:1|GV:0|RKN:0
-Gatchina - IT Region Network|UDP:0, 1, 2|TCP:0|GV:0, 1, 6|RKN:5
+Gatchina - IT Region Network|UDP:0, 1, 2|TCP:0|RKN:5
 Gatchina - SPBNIT|UDP:1|TCP:1|RKN:0
 Gelendzhik - OJSC Rostelecom Macroregional Branch South|UDP:0, 3|TCP:1|RKN:0
 Gelendzhik - PAO Rostelecom|UDP:0, 1|TCP:1|RKN:5
@@ -1997,4 +1998,3 @@ Teleseti Pskov - Pskov|UDP:2|TCP:1|RKN:5
 Terenga - Rostelecom networks|UDP:1|TCP:11|RKN:5
 Tikhoretsk - PJSC Rostelecom Macroregional Branch South|UDP:1|TCP:1|RKN:2
 Tikhvin - CityLink Ltd|UDP:7|TCP:2|RKN:1
-Tikhvin - SPBNIT|UDP:1|TCP:3|RKN:0
