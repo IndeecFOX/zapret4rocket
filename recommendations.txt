@@ -9,15 +9,17 @@
  - Arzamas|UDP:8|TCP:10|GV:3|RKN:0
  - Barnaul|UDP:2|TCP:8|GV:0|RKN:0
  - Bishkek|UDP:1|TCP:0|GV:1|RKN:0
+ - Bryansk|UDP:0|TCP:0|GV:12|RKN:1
  - Cheboksary|UDP:0|TCP:1|GV:1|RKN:1
  - Cherepovets|UDP:1|TCP:1|GV:1|RKN:5
  - Chernushka|UDP:1|TCP:1|GV:0|RKN:11
- - Dolgoprudnyy|UDP:1, 0, 2|TCP:0|GV:0, 1, 3|RKN:0
+ - Dolgoprudnyy|UDP:1, 0, 2|TCP:0|GV:0, 1, 2|RKN:5
  - Domodedovo|UDP:1|TCP:0|GV:2|RKN:0
  - Dronten|UDP:2|TCP:3|GV:1|RKN:0
  - Engels|UDP:1|TCP:4|GV:0|RKN:0
  - Frankfurt am Main|UDP:0, 7|TCP:1|GV:0, 1, 6|RKN:0
  - Fryazino|UDP:0|TCP:1|GV:5|RKN:0
+ - Gorbatovka|UDP:0|TCP:0|GV:0|RKN:0
  - Iglino|UDP:1|TCP:3|GV:1|RKN:9
  - Irkutsk|UDP:1|TCP:1|GV:1|RKN:5
  - Isheyevka|UDP:0|TCP:1|GV:16|RKN:12
@@ -42,7 +44,7 @@
  - Moscow|UDP:0, 1, 4|TCP:1|GV:1, 0, 4|RKN:0
  - Murino|UDP:0|TCP:0|GV:0|RKN:1
  - Naberezhnyye Chelny|UDP:0|TCP:0|GV:1|RKN:0
- - Nizhniy Novgorod|UDP:0|TCP:1|GV:1|RKN:16
+ - Nizhniy Novgorod|UDP:0, 1|TCP:1|GV:1|RKN:16
  - Norilsk|UDP:8|TCP:15|GV:17|RKN:11
  - Novocheboksarsk|UDP:0|TCP:0|GV:0|RKN:5
  - Novokuznetsk|UDP:1|TCP:0|GV:3, 11|RKN:4
@@ -50,6 +52,7 @@
  - Omsk|UDP:1, 0|TCP:11|GV:1, 0|RKN:5
  - Orel-Izumrud|UDP:0|TCP:0|GV:0|RKN:0
  - Oryol|UDP:0|TCP:0|GV:0|RKN:0
+ - Penza|UDP:1|TCP:1|GV:1|RKN:1
  - Perm|UDP:0|TCP:1|GV:1|RKN:0
  - Podolsk|UDP:1, 2, 8|TCP:1|GV:11, 1, 5|RKN:0
  - Polyarnyy|UDP:0|TCP:3|GV:0|RKN:1
@@ -57,7 +60,7 @@
  - Rostov-na-Donu|UDP:0, 1|TCP:0|GV:0, 1|RKN:0
  - Rostov-on-Don|UDP:0|TCP:0|GV:0|RKN:5
  - Ryazan|UDP:0|TCP:0|GV:1|RKN:2
- - Saint Petersburg|UDP:1, 0, 2|TCP:1|GV:1, 3, 0|RKN:0
+ - Saint Petersburg|UDP:1, 0, 2|TCP:1|GV:3, 1, 0|RKN:1
  - Sakharovo|UDP:1|TCP:9|GV:1|RKN:1
  - Samara|UDP:0, 1|TCP:1|GV:3|RKN:0
  - Saransk|UDP:0, 1, 4|TCP:0|GV:0, 1|RKN:0
@@ -80,11 +83,13 @@
  - Tuymazy|UDP:1|TCP:6|GV:1|RKN:5
  - Tver|UDP:4|TCP:0|GV:0, 1|RKN:0
  - Tyumen|UDP:2, 0, 1|TCP:17|GV:1, 0, 3|RKN:11
+ - Udobnaya|UDP:0|TCP:0|GV:0|RKN:0
  - Ufa|UDP:1, 0|TCP:6|GV:0, 1|RKN:0
  - Uglich|UDP:2|TCP:1|GV:1|RKN:2
  - Vardane|UDP:0|TCP:1|GV:1|RKN:0
  - Velikiy Novgorod|UDP:0|TCP:0|GV:1|RKN:5
  - Volga|UDP:6|TCP:6|GV:6|RKN:0
+ - Vologda|UDP:0|TCP:0|GV:16|RKN:0
  - Voronezh|UDP:0|TCP:0|GV:0, 1|RKN:0
  - Yanino-2|UDP:0|TCP:1|GV:1|RKN:0
  - Yaushi|UDP:2|TCP:0|GV:6|RKN:2
@@ -438,11 +443,11 @@ Frankfurt am Main - SEBEK sp. z o.o|UDP:0|TCP:0|GV:0|RKN:1
 Frankfurt am Main - Senko Digital LLC|UDP:6|TCP:0|GV:0|RKN:0
 Frankfurt am Main - Senko Digital Ltd|UDP:0, 2, 4|TCP:0|GV:0, 1|RKN:0
 Frankfurt am Main - Timeweb LLP|UDP:0|TCP:2|GV:0|RKN:0
-Freedom - Voronezh|UDP:2|TCP:2|GV:6|RKN:0
-Fremont - Kakharov Orinbassar|UDP:0|TCP:0|GV:6|RKN:10
-Fryazevo - Tele2 Russia Groups|UDP:0|TCP:1|GV:1|RKN:2
-Fryazino - Fryazino.net|UDP:2, 3, 0|TCP:1|GV:1, 0, 3|RKN:4
-Furmanov - Rostelecom networks|UDP:0|TCP:1|GV:0|RKN:0
+Freedom - Voronezh|UDP:2|TCP:2|RKN:0
+Fremont - Kakharov Orinbassar|UDP:0|TCP:0|RKN:10
+Fryazevo - Tele2 Russia Groups|UDP:0|TCP:1|RKN:2
+Fryazino - Fryazino.net|UDP:2, 3, 0|TCP:1|RKN:4
+Furmanov - Rostelecom networks|UDP:0|TCP:1|RKN:0
 Gatchina - IT Region Network|UDP:0, 1, 2|TCP:0|RKN:5
 Gatchina - SPBNIT|UDP:1|TCP:1|RKN:0
 Gelendzhik - OJSC Rostelecom Macroregional Branch South|UDP:0, 3|TCP:1|RKN:0
@@ -1993,8 +1998,3 @@ Techa - Ozyorsk Telecom base|UDP:1, 3|TCP:0|RKN:2
 Tehran - GoldIPv|UDP:0, 1, 2|TCP:0|RKN:3
 Tehran - RocketCloud.ru|UDP:0, 4|TCP:0|RKN:0
 Tel Aviv - Yandex.Cloud LLC|UDP:1|TCP:1|RKN:0
-Tele2 - Mezen|UDP:0|TCP:0|RKN:17
-Teleseti Pskov - Pskov|UDP:2|TCP:1|RKN:5
-Terenga - Rostelecom networks|UDP:1|TCP:11|RKN:5
-Tikhoretsk - PJSC Rostelecom Macroregional Branch South|UDP:1|TCP:1|RKN:2
-Tikhvin - CityLink Ltd|UDP:7|TCP:2|RKN:1
