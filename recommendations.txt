@@ -78,7 +78,7 @@
  - Taganrog|UDP:2|TCP:0|GV:0|RKN:0
  - Taman|UDP:1|TCP:6|GV:0|RKN:5
  - Tatarsk|UDP:4|TCP:0|GV:11|RKN:0
- - Tolyatti|UDP:0, 3|TCP:1|GV:3|RKN:3
+ - Tolyatti|UDP:0, 3|TCP:1|GV:3, 16|RKN:3
  - Tomsk|UDP:0|TCP:6|GV:3|RKN:0
  - Tula|UDP:0|TCP:2|GV:2|RKN:5
  - Tuymazy|UDP:1|TCP:6|GV:1|RKN:5
@@ -1853,7 +1853,7 @@ St Petersburg - IT Outsourcing LLC|UDP:0, 2, 4|TCP:0|RKN:0
 St Petersburg - ITMO University|UDP:0|TCP:17|RKN:1
 St Petersburg - JSC ER-Telecom Holding|UDP:0, 5|TCP:0|RKN:5
 St Petersburg - JSC ER-Telecom Holding Lipetsk branch|UDP:0|TCP:1|RKN:9
-St Petersburg - JSC Selectel|UDP:1, 0, 2|TCP:2|RKN:2
+St Petersburg - JSC Selectel|UDP:0, 1, 2|TCP:2|RKN:2
 St Petersburg - JSC Severen-Telecom|UDP:1, 0|TCP:1|RKN:2
 St Petersburg - JSC TIMEWEB|UDP:1, 0, 2|TCP:0|RKN:2
 St Petersburg - KTV Telecom Holding|UDP:0|TCP:0|RKN:0
