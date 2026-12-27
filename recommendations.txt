@@ -1087,6 +1087,7 @@ Moscow - Ltd OnLine|UDP:3|TCP:0|RKN:0
 Moscow - MARYNONET|UDP:1, 0|TCP:3|RKN:5
 Moscow - MegaFon|UDP:3, 0, 1|TCP:0|RKN:0
 Moscow - MEGAFON|UDP:1|TCP:1|RKN:0
+Moscow - Megasvyaz LLC|UDP:0|TCP:0|RKN:0
 Moscow - Mikron-Media LLC|UDP:0|TCP:0|RKN:11
 Moscow - MMT|UDP:0|TCP:0|RKN:11
 Moscow - Mobile TeleSystems|UDP:0, 1, 2|TCP:1|RKN:0
@@ -1457,7 +1458,7 @@ Penza - JSC Volgatelecom|UDP:0|TCP:1|RKN:4
 Penza - MTS Penza|UDP:4, 0, 7|TCP:1|RKN:0
 Penza - MTS PJSC|UDP:7, 1, 0|TCP:1|RKN:0
 Penza - Penzenskaya Telephonnaya company closed joint-stock |UDP:0|TCP:1|RKN:0
-Penza - PJSC Rostelecom|UDP:0, 5, 1|TCP:1|RKN:0
+Penza - PJSC Rostelecom|UDP:0, 1, 5|TCP:1|RKN:0
 Penza - Rostelecom MRF Volga|UDP:3, 1|TCP:1|RKN:3
 Penza - Rostelecom networks|UDP:0, 3, 1|TCP:1|RKN:5
 Penza - SM Ltd.|UDP:2, 1, 3|TCP:1|RKN:17
@@ -1504,6 +1505,7 @@ PJSC Rostelecom - Saint-Petersburg|UDP:1|TCP:1|RKN:5
 PJSC Rostelecom North-West Region|UDP:0, 4|TCP:0|RKN:0
 PJSC Vimpelcom|UDP:1|TCP:1|RKN:5
 planeta|UDP:2|TCP:2|RKN:0
+Pochinok - Rostelecom networks|UDP:0, 2|TCP:0|RKN:0
 Poddorye - CORBINA-BROADBAND|UDP:2, 3|TCP:0|RKN:0
 Podgornoye - Voronezh|UDP:0, 1, 7|TCP:1|RKN:0
 Podolsk - Buko LTD|UDP:0|TCP:0|RKN:2
@@ -1547,6 +1549,7 @@ Pyatigorsk - JSC Post Ltd Network|UDP:0, 1|TCP:0|RKN:1
 Pyatigorsk - OOO Post ltd|UDP:1, 4|TCP:0|RKN:0
 Pyatigorsk - Stavropol branch of OJSC Rostelecom|UDP:0|TCP:0|RKN:4
 Ramenskoye - CJSC AVIEL|UDP:0, 2, 1|TCP:2|RKN:5
+Ramenskoye - Intelsc Ltd.|UDP:2, 5, 1|TCP:1|RKN:0
 Ramenskoye - Net By Net Holding LLC|UDP:0, 1|TCP:1|RKN:5
 Ramenskoye - Ramtel Ltd.|UDP:0, 3|TCP:0|RKN:0
 Redcom BB Unlim|UDP:0|TCP:5|RKN:0
@@ -1921,7 +1924,7 @@ St Petersburg - UNIS Ltd.|UDP:0|TCP:0|RKN:2
 St Petersburg - V Online LLC.|UDP:0, 5|TCP:0|RKN:0
 St Petersburg - vds|UDP:1|TCP:2|RKN:13
 St Petersburg - Veesp datacenter|UDP:0, 1|TCP:0|RKN:0
-St Petersburg - VilTel Ltd|UDP:1, 0|TCP:0|RKN:1
+St Petersburg - VilTel Ltd|UDP:1, 0, 2|TCP:0|RKN:1
 St Petersburg - Viva LLC|UDP:1|TCP:9|RKN:15
 St Petersburg - VOLOGDA|UDP:0|TCP:0|RKN:5
 St Petersburg - VPS network|UDP:4|TCP:2|RKN:2
@@ -1995,6 +1998,3 @@ Tallinn - Intezio Worldwide Limited|UDP:3|TCP:1|RKN:0
 Taman - BCLan LLC|UDP:0|TCP:0|RKN:0
 Taman - CMS 21|UDP:0|TCP:3|RKN:4
 Taman - Miranda-Media B2C NAT  1|UDP:0|TCP:0|RKN:2
-Tambov - Hostkey B.V.|UDP:0, 1|TCP:0|RKN:4
-Tambov - LANTA Ltd|UDP:0, 4|TCP:0|RKN:5
-Tambov - Lanta Networks|UDP:0, 2, 4|TCP:0|RKN:0
