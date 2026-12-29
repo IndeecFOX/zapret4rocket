@@ -21,14 +21,14 @@
  - Fryazino|UDP:0|TCP:1|GV:5|RKN:0
  - Gorbatovka|UDP:0|TCP:0|GV:0|RKN:0
  - Iglino|UDP:1|TCP:3|GV:1|RKN:9
- - Irkutsk|UDP:1|TCP:1|GV:1|RKN:5
+ - Irkutsk|UDP:1, 7|TCP:1|GV:1, 16|RKN:5
  - Isheyevka|UDP:0|TCP:1|GV:16|RKN:12
  - Ivanovo|UDP:0|TCP:1|GV:1|RKN:1
  - Kaluga|UDP:4|TCP:1|GV:1|RKN:2
  - Kantemirovka|UDP:8|TCP:0|GV:0|RKN:0
  - Kazan|UDP:0, 3, 2|TCP:1|GV:0, 1|RKN:1
  - Kiknur|UDP:0|TCP:0|GV:11|RKN:12
- - Kirov|UDP:0, 1|TCP:0|GV:0, 1, 4|RKN:0
+ - Kirov|UDP:0, 1|TCP:0|GV:0, 1, 4|RKN:2
  - Kiyevskoye|UDP:1|TCP:3|GV:1|RKN:12
  - Kondratovo|UDP:5|TCP:11|GV:11|RKN:0
  - Krasnaya Polyana|UDP:0|TCP:0|GV:0|RKN:7
@@ -302,7 +302,7 @@ Bryansk - Rostelecom networks|UDP:0, 3, 5|TCP:0|GV:0, 13, 1|RKN:0
 Bryansk temporary|UDP:0|TCP:0|GV:1|RKN:5
 Buchs  Buchs - Plant Holding GmbH|UDP:2|TCP:1|GV:1|RKN:10
 Budyonnovsk - OJSC Rostelecom Macroregional Branch South|UDP:3|TCP:0|GV:1|RKN:0
-Bugry - SkyNet Ltd.|UDP:4|TCP:1|GV:1|RKN:0
+Bugry - SkyNet Ltd.|UDP:4|TCP:17|GV:16|RKN:1
 Buguruslan - Orenburg branch of OJSC VolgaTelecom|UDP:1, 4|TCP:1|GV:0, 1|RKN:4
 Buko LTD|UDP:0|TCP:6|GV:1|RKN:13
 Buzuluk - Orenburg branch of OJSC VolgaTelecom|UDP:0|TCP:0|GV:0|RKN:2
@@ -326,7 +326,7 @@ Cheboksary - Shupashkartrans-K Ltd.|UDP:1, 0, 2|TCP:1|GV:1, 0, 2|RKN:5
 Cheboksary - VolgaTelecom Cheboxary|UDP:1, 0|TCP:1|GV:1, 0, 3|RKN:5
 Chekhov - OOO NECSTEL|UDP:2, 4|TCP:0|GV:1, 7|RKN:0
 Chekhov - Vnet LLC|UDP:1, 2|TCP:1|GV:0, 2|RKN:0
-Chelyabinsk - Chelyabinsk-Signal|UDP:0|TCP:1|GV:1|RKN:0
+Chelyabinsk - Chelyabinsk-Signal|UDP:0|TCP:1|GV:16|RKN:0
 Chelyabinsk - CJSC ER-Telecom Holding Chelyabinsk branch|UDP:4, 0|TCP:1|GV:5, 0|RKN:5
 Chelyabinsk - INTERSV|UDP:0, 7|TCP:0|GV:0, 8, 1|RKN:0
 Chelyabinsk - Intersvyaz-2 JSC|UDP:0, 2, 1|TCP:0|GV:1, 0, 3|RKN:5
@@ -348,7 +348,7 @@ Cherepovets - SEVER-TELECOM|UDP:2, 1|TCP:1|GV:1, 0|RKN:1
 Cherepovets - SPBNIT|UDP:0|TCP:0|GV:0, 2|RKN:9
 Cherkessk - Cybercom Ltd.|UDP:3, 0|TCP:4|GV:11, 1, 0|RKN:0
 Chernigovskoye - OJSC Rostelecom Macroregional Branch South|UDP:2|TCP:0|GV:1|RKN:0
-Chernogolovka - LLC Incomsvyaz|UDP:0|TCP:0|GV:1|RKN:3
+Chernogolovka - LLC Incomsvyaz|UDP:6|TCP:1|GV:3|RKN:4
 Chisinau - AVA HOST SRL|UDP:3|TCP:0|GV:1|RKN:0
 Chisinau - Host Telecom LTD|UDP:1, 2|TCP:0|GV:0|RKN:0
 Chisinau - S.C. INFOTECH-GRUP S.R.L|UDP:0|TCP:0|GV:0|RKN:8
@@ -386,7 +386,7 @@ Dmitrov - Link Ltd.|UDP:0, 5|TCP:0|GV:0, 8|RKN:0
 Dmitrovskoye - Moscow Local Telephone Network OAO MGTS|UDP:0|TCP:1|GV:0|RKN:0
 doctype html - html data-beasties-container|UDP:5|TCP:0|GV:0|RKN:0
 Dolgoprudny - Lofis LLC|UDP:1|TCP:5|GV:2, 4|RKN:4
-Dolgoprudny - MIPT-TELECOM|UDP:1, 4|TCP:11|GV:0, 1, 7|RKN:5
+Dolgoprudny - MIPT-TELECOM|UDP:1, 4, 2|TCP:11|GV:0, 7, 1|RKN:5
 Dolgoprudny - Non state educational institution Educational |UDP:0|TCP:0|GV:0, 3|RKN:1
 dom.ru|UDP:3|TCP:0|GV:0|RKN:0
 Dom.ru - |UDP:3|TCP:9|GV:2|RKN:0
@@ -499,15 +499,15 @@ Irkutsk - BaykalWestCom|UDP:1|TCP:1|RKN:0
 Irkutsk - CJSC ER-Telecom Holding Irkutsk branch|UDP:0|TCP:2|RKN:2
 Irkutsk - Dream Net Ltd|UDP:0, 1|TCP:0|RKN:0
 Irkutsk - DVF Irkutsk MF-mobile|UDP:0, 1, 6|TCP:0|RKN:3
+Irkutsk - DVF Irkutsk YOTA-mobile|UDP:1|TCP:0|RKN:0
 Irkutsk - Hrustalny Telecom|UDP:1|TCP:17|RKN:0
 Irkutsk - INSYS network|UDP:2|TCP:1|RKN:2
 Irkutsk - JSC ER-Telecom Holding|UDP:0|TCP:1|RKN:5
 Irkutsk - JSC ER-Telecom Holding Irkutsk branch|UDP:1, 0, 3|TCP:0|RKN:0
 Irkutsk - JSC Rostelecom regional branch Siberia|UDP:0|TCP:0|RKN:5
-Irkutsk - Limited Liability Company TTK-Svyaz|UDP:1|TCP:11|RKN:0
+Irkutsk - Limited Liability Company TTK-Svyaz|UDP:0|TCP:1|RKN:0
 Irkutsk - MTS Irkutsk|UDP:2|TCP:8|RKN:17
 Irkutsk - MTS PJSC|UDP:6, 2, 0|TCP:5|RKN:0
-Irkutsk - OJSC Sibirtelecom|UDP:8|TCP:1|RKN:5
 Irkutsk - Orion telecom ltd|UDP:0|TCP:5|RKN:7
 Irkutsk - PJSC MegaFon|UDP:1|TCP:17|RKN:5
 Irkutsk - Rostelecom networks|UDP:0, 8, 1|TCP:0|RKN:0
@@ -519,7 +519,7 @@ Istanbul - Turksat Services|UDP:0|TCP:0|RKN:4
 Istra - IP PARK LLC|UDP:8|TCP:0|RKN:0
 Istra - OOO Istra.net|UDP:3, 0|TCP:0|RKN:0
 Istra - Zencom LTD|UDP:0|TCP:1|RKN:0
-Ivanovo - AS34351 some|UDP:0|TCP:3|RKN:9
+Ivanovo - AS34351 some|UDP:1|TCP:3|RKN:5
 Ivanovo - Centertelecom Ivanovsky Oues|UDP:0|TCP:7|RKN:10
 Ivanovo - CORBINA-BROADBAND|UDP:2|TCP:2|RKN:10
 Ivanovo - Home Users Network|UDP:0|TCP:0|RKN:0
@@ -639,7 +639,7 @@ Kirov - JSC ER-Telecom Holding|UDP:2, 1|TCP:1|RKN:5
 Kirov - JSC Relax|UDP:2|TCP:2|RKN:11
 Kirov - JSC RosTelecom|UDP:2|TCP:2|RKN:0
 Kirov - JSC VolgaTelecom|UDP:0, 3, 2|TCP:0|RKN:0
-Kirov - Mobile Telesystems PJSC|UDP:2, 0, 1|TCP:1|RKN:12
+Kirov - Mobile Telesystems PJSC|UDP:2, 1, 0|TCP:1|RKN:12
 Kirov - MTS PJSC|UDP:1, 2, 0|TCP:1|RKN:12
 Kirov - PJSC Rostelecom|UDP:3, 0, 1|TCP:17|RKN:0
 Kirov - Rostelecom networks|UDP:1, 0|TCP:0|RKN:0
@@ -923,7 +923,7 @@ Mineralnye Vody - Stavropol branch of OJSC Rostelecom|UDP:2|TCP:3|RKN:16
 Minusinsk - Alfatel Ltd|UDP:0|TCP:0|RKN:2
 Minusinsk - Kristelecom Ltd.|UDP:0|TCP:0|RKN:2
 Miranda - Feodosia|UDP:0|TCP:9|RKN:9
-Mirny - Kostroma-SVEN Networks|UDP:0|TCP:6|RKN:0
+Mirny - Kostroma-SVEN Networks|UDP:0, 1|TCP:0|RKN:0
 Molochnoye - Teleservis-plus LLC|UDP:0, 1|TCP:0|RKN:0
 Monchegorsk - PJSC Rostelecom|UDP:0|TCP:0|RKN:5
 Moscow - 108 TELECOM LLC|UDP:3|TCP:0|RKN:14
@@ -1377,7 +1377,7 @@ Obruchevo - Moscow Local Telephone Network OAO MGTS|UDP:0|TCP:0|RKN:0
 Obsharovka - METROMAX-VINF|UDP:0|TCP:0|RKN:5
 Odintsovo - AO Teleradiocompany Odintsovo|UDP:1, 7|TCP:0|RKN:0
 Odintsovo - Iskratelecom CJSC|UDP:2, 1, 0|TCP:0|RKN:0
-Odintsovo - Iskratelecom JSC|UDP:0, 1, 2|TCP:2|RKN:4
+Odintsovo - Iskratelecom JSC|UDP:0, 1, 2|TCP:0|RKN:4
 Odintsovo - JSC Ufanet|UDP:0, 3, 1|TCP:0|RKN:0
 Odintsovo - Odincovo broadband nets|UDP:1|TCP:2|RKN:5
 Odintsovo - ODINTV|UDP:1, 0|TCP:1|RKN:0
@@ -1491,7 +1491,7 @@ Pervouralsk - JSC ER-Telecom Holding|UDP:3|TCP:1|RKN:0
 Pervouralsk - VPN PPPoE customers Krasnoufimsk Sverdlovsk re|UDP:4|TCP:0|RKN:0
 Pervouralsk - VPN PPPoE customers Sverdlovsk reg. Interra Lt|UDP:3, 5, 1|TCP:1|RKN:0
 Pestretsy - PJSC Vimpelcom|UDP:0|TCP:0|RKN:7
-Petro-Slavyanka - SPRINTHOST.RU LLC|UDP:1|TCP:2|RKN:2
+Petro-Slavyanka - SPRINTHOST.RU LLC|UDP:1, 0|TCP:2|RKN:2
 Petropavlovsk-Kamchatsky - OJSC Rostelecom|UDP:1|TCP:1|RKN:1
 Petropavlovsk-Kamchatsky - Rostelecom networks|UDP:1|TCP:11|RKN:1
 Petrozavodsk - CityLink Ltd|UDP:0, 6, 1|TCP:11|RKN:2
