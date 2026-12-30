@@ -11,6 +11,7 @@
  - Bishkek|UDP:1|TCP:0|GV:1|RKN:0
  - Bryansk|UDP:0|TCP:0|GV:0|RKN:3
  - Cheboksary|UDP:0|TCP:1|GV:1|RKN:1
+ - Chelyabinsk|UDP:0|TCP:0|GV:3|RKN:0
  - Cherepovets|UDP:1|TCP:1|GV:1|RKN:5
  - Chernushka|UDP:1|TCP:1|GV:0|RKN:11
  - Dolgoprudnyy|UDP:1, 0, 2|TCP:0|GV:0, 1, 3|RKN:5
@@ -442,7 +443,7 @@ focuslife - |UDP:0|TCP:0|GV:1|RKN:0
 Frankfurt am Main - DpkgSoft International Limited|UDP:0|TCP:0|GV:0, 5|RKN:0
 Frankfurt am Main - Hostes LLC|UDP:0, 4|TCP:0|GV:3|RKN:0
 Frankfurt am Main - International Hosting Company Limited|UDP:0|TCP:0|GV:0|RKN:1
-Frankfurt am Main - NetCrafters OU|UDP:0|TCP:1|GV:1, 0|RKN:5
+Frankfurt am Main - NetCrafters OU|UDP:0|TCP:1|RKN:5
 Frankfurt am Main - OC NETWORKS LIMITED|UDP:1|TCP:2|RKN:0
 Frankfurt am Main - SEBEK sp. z o.o|UDP:0|TCP:0|RKN:1
 Frankfurt am Main - Senko Digital LLC|UDP:6|TCP:0|RKN:0
@@ -639,7 +640,7 @@ Kirov - JSC ER-Telecom Holding|UDP:2, 1|TCP:1|RKN:5
 Kirov - JSC Relax|UDP:2|TCP:2|RKN:11
 Kirov - JSC RosTelecom|UDP:2|TCP:2|RKN:0
 Kirov - JSC VolgaTelecom|UDP:0, 3, 2|TCP:0|RKN:0
-Kirov - Mobile Telesystems PJSC|UDP:2, 1, 0|TCP:1|RKN:12
+Kirov - Mobile Telesystems PJSC|UDP:2, 0, 1|TCP:1|RKN:12
 Kirov - MTS PJSC|UDP:1, 2, 0|TCP:1|RKN:12
 Kirov - PJSC Rostelecom|UDP:3, 0, 1|TCP:17|RKN:0
 Kirov - Rostelecom networks|UDP:1, 0|TCP:0|RKN:0
@@ -813,7 +814,7 @@ LENTEL|UDP:0|TCP:1|RKN:5
 Lermontov - OJSC Rostelecom Macroregional Branch South|UDP:3|TCP:0|RKN:0
 Lesnoy - INTERRA telecommunications group Ltd.|UDP:5|TCP:1|RKN:5
 Lesnoy - Mediacom.spec1-KT|UDP:0|TCP:2|RKN:0
-Letit - Vidnoe|UDP:0|TCP:1|RKN:1
+Letit - Vidnoe|UDP:0|TCP:10|RKN:1
 Lida - Reliable Software Ltd.|UDP:5|TCP:0|RKN:0
 Limburg an der Lahn - OVH SAS|UDP:0|TCP:1|RKN:1
 Line-r - SPb|UDP:0|TCP:0|RKN:0
@@ -889,7 +890,7 @@ Mariupol - Kompeatelecom Ltd.|UDP:0, 1, 2|TCP:0|RKN:0
 Mark itt - |UDP:0|TCP:11|RKN:0
 Martlesham - EE Limited|UDP:3|TCP:0|RKN:7
 Mayachnaya - Global Internet Solutions LLC|UDP:0|TCP:0|RKN:4
-Maykop - Mediagrand Ltd.|UDP:8, 0|TCP:1|RKN:17
+Maykop - Mediagrand Ltd.|UDP:8, 0, 3|TCP:1|RKN:17
 Maykop - Orgtechservice Ltd|UDP:0, 8|TCP:1|RKN:5
 Mayskiy - OJSC Rostelecom Macroregional Branch South|UDP:0|TCP:11|RKN:0
 Mednogorsk - Orenburg branch office of VolgaTelecom company|UDP:0|TCP:0|RKN:5
@@ -951,7 +952,7 @@ Moscow - Beget LLC|UDP:0, 1, 2|TCP:0|RKN:0
 Moscow - BIG TELECOM CLOSED JSC|UDP:0, 1, 2|TCP:0|RKN:0
 Moscow - BlueVPS OU|UDP:0, 1|TCP:0|RKN:2
 Moscow - BNET|UDP:3|TCP:0|RKN:4
-Moscow - brand AtHome|UDP:2|TCP:1|RKN:2
+Moscow - brand AtHome|UDP:2|TCP:1|RKN:4
 Moscow - Centr Tekhnicheskogo Obsluzhivania FNPR Ltd|UDP:5|TCP:1|RKN:0
 Moscow - Chernyshov Aleksandr Aleksandrovich|UDP:0, 4, 1|TCP:0|RKN:4
 Moscow - Citytelecom LLC|UDP:0, 1|TCP:0|RKN:0
@@ -1105,7 +1106,7 @@ Moscow - NCNET|UDP:0, 3, 1|TCP:0|RKN:0
 Moscow - Net By Net Holding LLC|UDP:3, 0, 1|TCP:1|RKN:0
 Moscow - Net By Net Holding LLC Kursk|UDP:0, 1|TCP:0|RKN:0
 Moscow - NetByNet|UDP:0, 1|TCP:0|RKN:5
-Moscow - Netorn LLC|UDP:5|TCP:1|RKN:0
+Moscow - Netorn LLC|UDP:5|TCP:1|RKN:4
 Moscow - New Communication Technologies LLC|UDP:5|TCP:5|RKN:0
 Moscow - New Hosting Technologies LLC|UDP:0, 7, 1|TCP:1|RKN:5
 Moscow - NIC-HOSTING|UDP:3|TCP:2|RKN:0
@@ -1176,6 +1177,7 @@ Moscow - TZ-Telecom MSK Address|UDP:0|TCP:0|RKN:5
 Moscow - UUT|UDP:7, 0, 1|TCP:0|RKN:0
 Moscow - VDS-Telecom LLC.|UDP:0|TCP:1|RKN:2
 Moscow - VDSINA|UDP:1, 8|TCP:0|RKN:0
+Moscow - Vladislav Doniy|UDP:3|TCP:3|RKN:3
 Moscow - Vlasiha|UDP:0|TCP:1|RKN:12
 Moscow - WAIcore Ltd|UDP:6, 0, 4|TCP:1|RKN:4
 Moscow - WEBDC|UDP:2|TCP:0|RKN:0
@@ -1497,7 +1499,7 @@ Petropavlovsk-Kamchatsky - Rostelecom networks|UDP:1|TCP:11|RKN:1
 Petrozavodsk - CityLink Ltd|UDP:0, 6, 1|TCP:11|RKN:2
 Petrozavodsk - CityLink Ltd ISP|UDP:1, 4|TCP:1|RKN:0
 Petrozavodsk - Rostelecom networks|UDP:0|TCP:0|RKN:0
-Petrozavodsk - Svyazservice LTD|UDP:0|TCP:0|RKN:9
+Petrozavodsk - Svyazservice LTD|UDP:0, 1|TCP:0|RKN:0
 Pinerovka - Helou LLC|UDP:0|TCP:3|RKN:6
 Pitkyaranta - CityLink Ltd|UDP:0|TCP:0|RKN:0
 Pjsc Mgts|UDP:0|TCP:0|RKN:1
@@ -1890,7 +1892,7 @@ St Petersburg - P.A.K.T LLC|UDP:0, 1, 2|TCP:0|RKN:0
 St Petersburg - Petersburg Internet Network ltd.|UDP:0|TCP:0|RKN:4
 St Petersburg - PJSC Megafon SZF|UDP:1, 0, 2|TCP:1|RKN:0
 St Petersburg - PJSC Rostelecom|UDP:0, 2, 1|TCP:1|RKN:2
-St Petersburg - PJSC Rostelecom North-West Region|UDP:1, 0|TCP:0|RKN:4
+St Petersburg - PJSC Rostelecom North-West Region|UDP:1, 0|TCP:0|RKN:0
 St Petersburg - PJSC Rostelecom Russian Federation|UDP:1|TCP:0|RKN:0
 St Petersburg - PJSC Vimpelcom|UDP:0, 2, 7|TCP:1|RKN:0
 St Petersburg - Prostor Telecomm|UDP:6|TCP:2|RKN:11
@@ -1996,5 +1998,3 @@ Taganrog - Rostov-On-Don NAT08 Network|UDP:1, 0|TCP:0|RKN:0
 Takhtamukay - Umniy Dom LLC|UDP:0|TCP:5|RKN:0
 Taldom - LLC Telecom MPK|UDP:0, 1|TCP:0|RKN:4
 Tallinn - Global Connectivity Solutions LLP|UDP:0|TCP:0|RKN:17
-Tallinn - Intezio Worldwide Limited|UDP:3|TCP:1|RKN:0
-Taman - BCLan LLC|UDP:0|TCP:0|RKN:0
