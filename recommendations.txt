@@ -20,7 +20,7 @@
  - Engels|UDP:1|TCP:4|GV:0|RKN:0
  - Frankfurt am Main|UDP:0, 7|TCP:1|GV:0, 1, 6|RKN:0
  - Fryazino|UDP:0|TCP:1|GV:5|RKN:0
- - Gorbatovka|UDP:0|TCP:0|GV:0|RKN:0
+ - Gorbatovka|UDP:2|TCP:0|GV:0|RKN:0
  - Iglino|UDP:1|TCP:3|GV:1|RKN:9
  - Irkutsk|UDP:1, 7|TCP:1|GV:1, 16|RKN:5
  - Isheyevka|UDP:0|TCP:1|GV:16|RKN:12
@@ -50,7 +50,7 @@
  - Norilsk|UDP:8|TCP:15|GV:17|RKN:11
  - Novocheboksarsk|UDP:0|TCP:0|GV:0|RKN:5
  - Novokuznetsk|UDP:1|TCP:0|GV:3, 11|RKN:4
- - Novosibirsk|UDP:5, 6, 4|TCP:0|GV:2, 1, 4|RKN:0
+ - Novosibirsk|UDP:5, 4, 6|TCP:0|GV:2, 4, 8|RKN:0
  - Omsk|UDP:1, 0|TCP:11|GV:1, 0|RKN:5
  - Orel-Izumrud|UDP:0|TCP:0|GV:0|RKN:0
  - Oryol|UDP:0|TCP:0|GV:0|RKN:0
@@ -63,8 +63,8 @@
  - Rostov-na-Donu|UDP:0, 1|TCP:0|GV:0, 1|RKN:0
  - Rostov-on-Don|UDP:0|TCP:0|GV:0|RKN:5
  - Ryazan|UDP:0|TCP:0|GV:1|RKN:2
- - Saint Petersburg|UDP:1, 0, 2|TCP:1|GV:3, 1, 0|RKN:1
- - Sakharovo|UDP:1|TCP:9|GV:1|RKN:1
+ - Saint Petersburg|UDP:1, 0, 2|TCP:1|GV:3, 0, 1|RKN:1
+ - Sakharovo|UDP:2|TCP:17|GV:16|RKN:1
  - Samara|UDP:0, 1|TCP:1|GV:3|RKN:0
  - Saransk|UDP:0, 1, 4|TCP:0|GV:0, 1|RKN:0
  - Saratov|UDP:7|TCP:4|GV:1|RKN:13
@@ -165,6 +165,7 @@ Amsterdam - OC NETWORKS LIMITED|UDP:0|TCP:0|GV:0|RKN:2
 Amsterdam - Play2go International Limited|UDP:0|TCP:1|GV:1|RKN:0
 Amsterdam - PT Atharva Telematika Persada|UDP:2|TCP:2|GV:1|RKN:2
 Amsterdam - Servers Tech Fzco|UDP:0, 1|TCP:1|GV:1, 0, 13|RKN:0
+Amsterdam - Shereverov Marat Ahmedovich|UDP:2|TCP:1|GV:1|RKN:1
 Amsterdam - TW-Cloud|UDP:0|TCP:0|GV:1|RKN:7
 Amsterdam - Wireless Ltd|UDP:3|TCP:9|GV:3|RKN:5
 Amsterdam - xorek.cloud International LTD|UDP:1|TCP:1|GV:1|RKN:0
@@ -442,7 +443,7 @@ firstbyte|UDP:0|TCP:0|GV:0|RKN:2
 focuslife - |UDP:0|TCP:0|GV:1|RKN:0
 Frankfurt am Main - DpkgSoft International Limited|UDP:0|TCP:0|GV:0, 5|RKN:0
 Frankfurt am Main - Hostes LLC|UDP:0, 4|TCP:0|GV:3|RKN:0
-Frankfurt am Main - International Hosting Company Limited|UDP:0|TCP:0|GV:0|RKN:1
+Frankfurt am Main - International Hosting Company Limited|UDP:0|TCP:0|RKN:1
 Frankfurt am Main - NetCrafters OU|UDP:0|TCP:1|RKN:5
 Frankfurt am Main - OC NETWORKS LIMITED|UDP:1|TCP:2|RKN:0
 Frankfurt am Main - SEBEK sp. z o.o|UDP:0|TCP:0|RKN:1
@@ -557,7 +558,7 @@ JSC TIMEWEB|UDP:0|TCP:0|RKN:7
 JSC Ufanet|UDP:0|TCP:0|RKN:5
 JustLan - |UDP:1|TCP:0|RKN:0
 justlan - voronezh|UDP:1|TCP:5|RKN:12
-k-telekom|UDP:0|TCP:1|RKN:0
+k-telekom|UDP:7|TCP:1|RKN:0
 Kaliningrad - CORBINA-BROADBAND|UDP:0|TCP:0|RKN:0
 Kaliningrad - OOO Kompaniya Etype|UDP:0, 1, 4|TCP:0|RKN:0
 Kaliningrad - PJSC Rostelecom North-West Region|UDP:1, 0|TCP:0|RKN:14
@@ -572,7 +573,7 @@ Kaluga - CORBINA-BROADBAND|UDP:0, 4|TCP:0|RKN:0
 Kaluga - Helou LLC|UDP:0, 3|TCP:1|RKN:0
 Kaluga - Macroregional Center|UDP:0, 2|TCP:1|RKN:12
 Kaluga - MAXnet Systems Ltd.|UDP:0, 6|TCP:0|RKN:0
-Kaluga - MTS PJSC|UDP:0, 1|TCP:0|RKN:0
+Kaluga - MTS PJSC|UDP:0, 2|TCP:0|RKN:0
 Kaluga - PJSC Rostelecom|UDP:4, 0, 1|TCP:1|RKN:5
 Kaluga - PJSC Vimpelcom|UDP:1, 0, 2|TCP:1|RKN:2
 Kaluga - Rostelecom networks|UDP:3, 0, 1|TCP:1|RKN:4
@@ -814,7 +815,7 @@ LENTEL|UDP:0|TCP:1|RKN:5
 Lermontov - OJSC Rostelecom Macroregional Branch South|UDP:3|TCP:0|RKN:0
 Lesnoy - INTERRA telecommunications group Ltd.|UDP:5|TCP:1|RKN:5
 Lesnoy - Mediacom.spec1-KT|UDP:0|TCP:2|RKN:0
-Letit - Vidnoe|UDP:0|TCP:10|RKN:1
+Letit - Vidnoe|UDP:3|TCP:1|RKN:1
 Lida - Reliable Software Ltd.|UDP:5|TCP:0|RKN:0
 Limburg an der Lahn - OVH SAS|UDP:0|TCP:1|RKN:1
 Line-r - SPb|UDP:0|TCP:0|RKN:0
@@ -1997,4 +1998,3 @@ Taganrog - Rostov-On-Don NAT07 Network|UDP:0|TCP:0|RKN:0
 Taganrog - Rostov-On-Don NAT08 Network|UDP:1, 0|TCP:0|RKN:0
 Takhtamukay - Umniy Dom LLC|UDP:0|TCP:5|RKN:0
 Taldom - LLC Telecom MPK|UDP:0, 1|TCP:0|RKN:4
-Tallinn - Global Connectivity Solutions LLP|UDP:0|TCP:0|RKN:17
