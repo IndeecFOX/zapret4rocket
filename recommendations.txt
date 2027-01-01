@@ -63,7 +63,7 @@
  - Rostov-na-Donu|UDP:0, 1|TCP:0|GV:0, 1|RKN:0
  - Rostov-on-Don|UDP:0|TCP:0|GV:0|RKN:5
  - Ryazan|UDP:0|TCP:0|GV:1|RKN:2
- - Saint Petersburg|UDP:1, 0, 2|TCP:1|GV:3, 0, 1|RKN:1
+ - Saint Petersburg|UDP:1, 0, 2|TCP:1|GV:3, 1, 0|RKN:1
  - Sakharovo|UDP:2|TCP:17|GV:16|RKN:1
  - Samara|UDP:0, 1|TCP:1|GV:3|RKN:0
  - Saransk|UDP:0, 1, 4|TCP:0|GV:0, 1|RKN:0
@@ -1107,7 +1107,7 @@ Moscow - NCNET|UDP:0, 3, 1|TCP:0|RKN:0
 Moscow - Net By Net Holding LLC|UDP:3, 0, 1|TCP:1|RKN:0
 Moscow - Net By Net Holding LLC Kursk|UDP:0, 1|TCP:0|RKN:0
 Moscow - NetByNet|UDP:0, 1|TCP:0|RKN:5
-Moscow - Netorn LLC|UDP:5|TCP:1|RKN:4
+Moscow - Netorn LLC|UDP:5|TCP:1|RKN:0
 Moscow - New Communication Technologies LLC|UDP:5|TCP:5|RKN:0
 Moscow - New Hosting Technologies LLC|UDP:0, 7, 1|TCP:1|RKN:5
 Moscow - NIC-HOSTING|UDP:3|TCP:2|RKN:0
@@ -1525,7 +1525,7 @@ POIG Ltd|UDP:1, 3|TCP:0|RKN:0
 Pokrovskoye - Abdurakhmanov Magomed Zikrulaevich|UDP:2|TCP:6|RKN:0
 Polevskoy - INTERRA telecommunications group Ltd.|UDP:8, 0, 5|TCP:1|RKN:1
 Polevskoy - LLC KomTehCentr|UDP:1|TCP:1|RKN:12
-Polevskoy - VPN PPPoE customers Sverdlovsk reg. Interra Ltd.|UDP:3|TCP:1|RKN:12
+Polevskoy - VPN PPPoE customers Sverdlovsk reg. Interra Ltd.|UDP:3, 0|TCP:1|RKN:12
 Polyarnyy - PJSC Rostelecom North-West region|UDP:0|TCP:0|RKN:5
 Polyarnyye Zori - PJSC Rostelecom|UDP:0, 6, 1|TCP:0|RKN:5
 Pontonnyy - Global Network Management Inc|UDP:0|TCP:0|RKN:6
@@ -1917,6 +1917,7 @@ St Petersburg - SPb Yota PAT|UDP:1, 2|TCP:0|RKN:0
 St Petersburg - SPBNIT|UDP:2, 0, 1|TCP:1|RKN:5
 St Petersburg - SPRINTHOST.RU LLC|UDP:0, 1|TCP:1|RKN:0
 St Petersburg - Start LLC|UDP:0, 3, 2|TCP:0|RKN:0
+St Petersburg - T2 Russia Groups|UDP:1|TCP:6|RKN:7
 St Petersburg - Tele2 Russia Groups|UDP:0, 1|TCP:4|RKN:0
 St Petersburg - Teleskan-Intercom Ltd|UDP:0|TCP:0|RKN:0
 St Petersburg - Teleskan-Intercom Ltd. network|UDP:1|TCP:1|RKN:5
@@ -1993,8 +1994,7 @@ Syktyvkar - PJSC Rostelecom North-West Region|UDP:8|TCP:11|RKN:5
 Syktyvkar - Rostelecom networks|UDP:1|TCP:1|RKN:5
 Syktyvkar - Saint Petersburg T-Mobile|UDP:0|TCP:0|RKN:0
 t2|UDP:1|TCP:0|RKN:0
+Taganrog - Consumer Internet Cooperative PG-19|UDP:0|TCP:0|RKN:10
 Taganrog - MTS PJSC|UDP:0|TCP:0|RKN:3
 Taganrog - Rostov-On-Don NAT07 Network|UDP:0|TCP:0|RKN:0
 Taganrog - Rostov-On-Don NAT08 Network|UDP:1, 0|TCP:0|RKN:0
-Takhtamukay - Umniy Dom LLC|UDP:0|TCP:5|RKN:0
-Taldom - LLC Telecom MPK|UDP:0, 1|TCP:0|RKN:4
