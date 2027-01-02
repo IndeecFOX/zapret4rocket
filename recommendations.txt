@@ -64,7 +64,6 @@
  - Rostov-on-Don|UDP:0|TCP:0|GV:0|RKN:5
  - Ryazan|UDP:0|TCP:0|GV:1|RKN:2
  - Saint Petersburg|UDP:1, 0, 2|TCP:1|GV:3, 1, 0|RKN:1
- - Sakharovo|UDP:2|TCP:17|GV:16|RKN:1
  - Samara|UDP:0, 1|TCP:1|GV:3|RKN:0
  - Saransk|UDP:0, 1, 4|TCP:0|GV:0, 1|RKN:0
  - Saratov|UDP:7|TCP:4|GV:1|RKN:13
@@ -303,7 +302,7 @@ Bryansk - PJSC Rostelecom|UDP:0, 4, 3|TCP:0|GV:0, 1, 5|RKN:3
 Bryansk - Rostelecom networks|UDP:0, 3, 5|TCP:0|GV:0, 13, 1|RKN:0
 Bryansk temporary|UDP:0|TCP:0|GV:1|RKN:5
 Buchs  Buchs - Plant Holding GmbH|UDP:2|TCP:1|GV:1|RKN:10
-Budyonnovsk - OJSC Rostelecom Macroregional Branch South|UDP:3|TCP:0|GV:1|RKN:0
+Budyonnovsk - OJSC Rostelecom Macroregional Branch South|UDP:3|TCP:4|GV:1, 16|RKN:0
 Bugry - SkyNet Ltd.|UDP:4|TCP:17|GV:16|RKN:1
 Buguruslan - Orenburg branch of OJSC VolgaTelecom|UDP:1, 4|TCP:1|GV:0, 1|RKN:4
 Buko LTD|UDP:0|TCP:6|GV:1|RKN:13
@@ -443,7 +442,7 @@ firstbyte|UDP:0|TCP:0|GV:0|RKN:2
 focuslife - |UDP:0|TCP:0|GV:1|RKN:0
 Frankfurt am Main - DpkgSoft International Limited|UDP:0|TCP:0|GV:0, 5|RKN:0
 Frankfurt am Main - Hostes LLC|UDP:0, 4|TCP:0|GV:3|RKN:0
-Frankfurt am Main - International Hosting Company Limited|UDP:0|TCP:0|RKN:1
+Frankfurt am Main - International Hosting Company Limited|UDP:0|TCP:0|GV:0|RKN:1
 Frankfurt am Main - NetCrafters OU|UDP:0|TCP:1|RKN:5
 Frankfurt am Main - OC NETWORKS LIMITED|UDP:1|TCP:2|RKN:0
 Frankfurt am Main - SEBEK sp. z o.o|UDP:0|TCP:0|RKN:1
@@ -1011,7 +1010,7 @@ Moscow - FVNO-R|UDP:0, 1, 2|TCP:1|RKN:4
 Moscow - Garant-Park-Internet LLC|UDP:0|TCP:0|RKN:2
 Moscow - GCOM|UDP:1|TCP:17|RKN:12
 Moscow - Gigakom Sistems OOO|UDP:0|TCP:2|RKN:2
-Moscow - Gilmutdinov Ildar Aydarovich|UDP:1, 0|TCP:0|RKN:0
+Moscow - Gilmutdinov Ildar Aydarovich|UDP:1, 0, 2|TCP:0|RKN:0
 Moscow - GIR SER|UDP:0|TCP:4|RKN:0
 Moscow - Global Cloud Network LLC|UDP:0|TCP:0|RKN:0
 Moscow - Global Internet Solutions LLC|UDP:2|TCP:0|RKN:0
@@ -1039,7 +1038,7 @@ Moscow - International Hosting Company Limited|UDP:8|TCP:6|RKN:11
 Moscow - Internet-Cosmos Ltd.|UDP:7, 3, 5|TCP:0|RKN:5
 Moscow - IpServer|UDP:0|TCP:0|RKN:4
 Moscow - Iskratelecom CJSC|UDP:2|TCP:1|RKN:0
-Moscow - Iskratelecom JSC|UDP:2, 1, 0|TCP:0|RKN:0
+Moscow - Iskratelecom JSC|UDP:1, 2, 0|TCP:0|RKN:0
 Moscow - ISP-company COMPLAT|UDP:0, 1, 4|TCP:0|RKN:0
 Moscow - IT Outsourcing LLC|UDP:0, 1, 2|TCP:0|RKN:0
 Moscow - it-garage|UDP:3|TCP:0|RKN:0
@@ -1292,7 +1291,7 @@ Nizhniy Novgorod - OJSC VolgaTelecom|UDP:4|TCP:0|RKN:0
 Nizhniy Novgorod - PJSC MegaFon|UDP:0, 1|TCP:0|RKN:0
 Nizhniy Novgorod - PJSC Rostelecom|UDP:0, 3|TCP:1|RKN:0
 Nizhniy Novgorod - PJSC Vimpelcom|UDP:0, 2, 1|TCP:1|RKN:0
-Nizhniy Novgorod - Rostelecom networks|UDP:1, 0, 2|TCP:1|RKN:0
+Nizhniy Novgorod - Rostelecom networks|UDP:1, 0, 2|TCP:0|RKN:0
 Nizhniy Novgorod - ru.sandy|UDP:0, 2, 3|TCP:2|RKN:12
 Nizhniy Ufaley - OJSC uralsvyazinform|UDP:0|TCP:0|RKN:4
 Nizhny Tagil - LLC Cifrovie Seti Urala|UDP:0, 2|TCP:0|RKN:1
@@ -1917,7 +1916,7 @@ St Petersburg - SPb Yota PAT|UDP:1, 2|TCP:0|RKN:0
 St Petersburg - SPBNIT|UDP:2, 0, 1|TCP:1|RKN:5
 St Petersburg - SPRINTHOST.RU LLC|UDP:0, 1|TCP:1|RKN:0
 St Petersburg - Start LLC|UDP:0, 3, 2|TCP:0|RKN:0
-St Petersburg - T2 Russia Groups|UDP:1|TCP:6|RKN:7
+St Petersburg - T2 Russia Groups|UDP:6|TCP:1|RKN:7
 St Petersburg - Tele2 Russia Groups|UDP:0, 1|TCP:4|RKN:0
 St Petersburg - Teleskan-Intercom Ltd|UDP:0|TCP:0|RKN:0
 St Petersburg - Teleskan-Intercom Ltd. network|UDP:1|TCP:1|RKN:5
@@ -1994,7 +1993,8 @@ Syktyvkar - PJSC Rostelecom North-West Region|UDP:8|TCP:11|RKN:5
 Syktyvkar - Rostelecom networks|UDP:1|TCP:1|RKN:5
 Syktyvkar - Saint Petersburg T-Mobile|UDP:0|TCP:0|RKN:0
 t2|UDP:1|TCP:0|RKN:0
-Taganrog - Consumer Internet Cooperative PG-19|UDP:0|TCP:0|RKN:10
+Taganrog - Consumer Internet Cooperative PG-19|UDP:0|TCP:1|RKN:11
 Taganrog - MTS PJSC|UDP:0|TCP:0|RKN:3
 Taganrog - Rostov-On-Don NAT07 Network|UDP:0|TCP:0|RKN:0
 Taganrog - Rostov-On-Don NAT08 Network|UDP:1, 0|TCP:0|RKN:0
+Takhtamukay - Umniy Dom LLC|UDP:0|TCP:5|RKN:0
